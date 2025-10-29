@@ -1,0 +1,716 @@
+=== FAILED PDF ANALYSIS SUMMARY ===
+
+
+============================================================
+MUNICIPALITY: BONPLAND
+============================================================
+STATUS: EXTRACTION SUCCESSFUL
+PAGES: 18
+  Page 1: 595.0x842.0, text objects: 1509, tables: 0
+  Page 2: 595.0x842.0, text objects: 857, tables: 0
+  Page 3: 595.0x842.0, text objects: 0, tables: 0
+  Page 4: 595.0x842.0, text objects: 1377, tables: 0
+  Page 5: 595.0x842.0, text objects: 954, tables: 0
+  Page 6: 595.0x842.0, text objects: 0, tables: 0
+  Page 7: 595.0x842.0, text objects: 1523, tables: 0
+  Page 8: 595.0x842.0, text objects: 644, tables: 0
+  Page 9: 595.0x842.0, text objects: 0, tables: 0
+  Page 10: 595.0x842.0, text objects: 1522, tables: 0
+  Page 11: 595.0x842.0, text objects: 830, tables: 0
+  Page 12: 595.0x842.0, text objects: 0, tables: 0
+  Page 13: 595.0x842.0, text objects: 1496, tables: 0
+  Page 14: 595.0x842.0, text objects: 824, tables: 0
+  Page 15: 595.0x842.0, text objects: 0, tables: 0
+  Page 16: 595.0x842.0, text objects: 1453, tables: 0
+  Page 17: 595.0x842.0, text objects: 882, tables: 0
+  Page 18: 595.0x842.0, text objects: 0, tables: 0
+
+TEXT STATISTICS:
+  Total characters: 14313
+  Total lines: 333
+
+PATTERNS FOUND:
+  name_patterns: 43 matches
+    Examples: Ley Orgánica, Código Electoral
+Provincial, Fiscal Electoral, Francisco Javier González
+Junior
+Secretario Electoral
+Juzgado Civil, Código Electoral Provincial
+  party_keywords: 27 matches
+    Examples: ALIANZA, Alianza
+  positions: 16 matches
+    Examples: Secretario, INTENDENTE
+  numbers_in_sequence: 318 matches
+    Examples: 37, 723, 8, 224, 36
+  uppercase_words: 318 matches
+    Examples: RODRIGUEZ, SILVIA, LEANDRO, ROLDÁN, COTITO
+  phone_patterns: 18 matches
+    Examples:  276953, 276602, 276949,  276602, 276953
+
+STRUCTURE ANALYSIS:
+  Table-like lines: 177
+  Lines with numbers: 133
+  Lines with capitals: 278
+  Blank lines: 13
+
+CANDIDATE-LIKE PATTERNS: 50
+
+SAMPLE TEXT (first 500 chars):
+
+--- PAGE 1 ---
+*EXP - 276597/25*
+EXP 276597/25
+"NUEVA ALIANZA BONPLAND S/ RECONOCIMIENTO DE ALIANZA
+(BONPLAND) "
+N.º 127 Corrientes, 21 de julio de 2025.
+VISTOS: Estos autos caratulados: "NUEVA ALIANZA BONPLAND S/
+RECONOCIMIENTO DE ALIANZA (BONPLAND)", Expte. N° 276597/25
+RESULTA:
+Se presentan los apoderados de la Alianza de autos, solicitando la
+oficialización de los candidatos propuestos para los próximos comicios
+electorales.
+Obran glosadas las documentales e informes solicitados y el Dictam
+
+----------------------------------------
+
+============================================================
+MUNICIPALITY: GOYA
+============================================================
+STATUS: EXTRACTION SUCCESSFUL
+PAGES: 18
+  Page 1: 595.0x842.0, text objects: 1562, tables: 0
+  Page 2: 595.0x842.0, text objects: 475, tables: 0
+  Page 3: 595.0x842.0, text objects: 0, tables: 0
+  Page 4: 595.0x842.0, text objects: 1575, tables: 0
+  Page 5: 595.0x842.0, text objects: 1234, tables: 0
+  Page 6: 595.0x842.0, text objects: 0, tables: 0
+  Page 7: 595.0x842.0, text objects: 1562, tables: 0
+  Page 8: 595.0x842.0, text objects: 1012, tables: 0
+  Page 9: 595.0x842.0, text objects: 0, tables: 0
+  Page 10: 595.0x842.0, text objects: 1579, tables: 0
+  Page 11: 595.0x842.0, text objects: 1249, tables: 0
+  Page 12: 595.0x842.0, text objects: 0, tables: 0
+  Page 13: 595.0x842.0, text objects: 1571, tables: 0
+  Page 14: 595.0x842.0, text objects: 1232, tables: 0
+  Page 15: 595.0x842.0, text objects: 0, tables: 0
+  Page 16: 595.0x842.0, text objects: 1563, tables: 0
+  Page 17: 595.0x842.0, text objects: 1233, tables: 0
+  Page 18: 595.0x842.0, text objects: 0, tables: 0
+
+TEXT STATISTICS:
+  Total characters: 16223
+  Total lines: 351
+
+PATTERNS FOUND:
+  name_patterns: 54 matches
+    Examples: Comercial
+Firmado, Ley Orgánica, Código Electoral
+Provincial, Secretario Electoral
+Juzgado Civil, Comercial
+Dr
+  party_keywords: 24 matches
+    Examples: PARTIDO, ALIANZA, Partido, Alianza
+  positions: 26 matches
+    Examples: Secretario, INTENDENTE
+  numbers_in_sequence: 482 matches
+    Examples: 132, 446, 216, 37, 8
+  uppercase_words: 431 matches
+    Examples: VERON, NAGEL, VISTO, ELISABET, CRISTINA
+  phone_patterns: 18 matches
+    Examples: 277005,  276991, 277010, 277659,  276648
+
+STRUCTURE ANALYSIS:
+  Table-like lines: 208
+  Lines with numbers: 162
+  Lines with capitals: 295
+  Blank lines: 13
+
+CANDIDATE-LIKE PATTERNS: 50
+
+SAMPLE TEXT (first 500 chars):
+
+--- PAGE 1 ---
+*EXP - 276648/25*
+EXP 276648/25
+"CAMBIÁ GOYA S/ RECONOCIMIENTO DE ALIANZA (GOYA) "
+Nº 488 Corrientes, 29 de Julio de 2025.-
+VISTO: Estos autos caratulados: "CAMBIÁ GOYA S/ RECONOCIMIENTO
+DE ALIANZA (GOYA) ", Expte. N° 276648/25;
+RESULTA:
+Se presentan los apoderados de la Alianza de autos, solicitando la
+oficialización de los candidatos propuestos para los próximos comicios
+electorales.
+Obran glosadas las documentales e informes solicitados y el Dictamen
+de la Sra. Fiscal Electora
+
+----------------------------------------
+
+============================================================
+MUNICIPALITY: SANTO TOME
+============================================================
+STATUS: EXTRACTION SUCCESSFUL
+PAGES: 27
+  Page 1: 595.0x842.0, text objects: 1409, tables: 0
+  Page 2: 595.0x842.0, text objects: 1050, tables: 0
+  Page 3: 595.0x842.0, text objects: 0, tables: 0
+  Page 4: 595.0x842.0, text objects: 1649, tables: 0
+  Page 5: 595.0x842.0, text objects: 1124, tables: 0
+  Page 6: 595.0x842.0, text objects: 0, tables: 0
+  Page 7: 595.0x842.0, text objects: 1475, tables: 0
+  Page 8: 595.0x842.0, text objects: 1206, tables: 0
+  Page 9: 595.0x842.0, text objects: 0, tables: 0
+  Page 10: 595.0x842.0, text objects: 1403, tables: 0
+  Page 11: 595.0x842.0, text objects: 1266, tables: 0
+  Page 12: 595.0x842.0, text objects: 0, tables: 0
+  Page 13: 595.0x842.0, text objects: 1401, tables: 0
+  Page 14: 595.0x842.0, text objects: 1275, tables: 0
+  Page 15: 595.0x842.0, text objects: 0, tables: 0
+  Page 16: 595.0x842.0, text objects: 1569, tables: 0
+  Page 17: 595.0x842.0, text objects: 982, tables: 0
+  Page 18: 595.0x842.0, text objects: 0, tables: 0
+  Page 19: 595.0x842.0, text objects: 1461, tables: 0
+  Page 20: 595.0x842.0, text objects: 997, tables: 0
+  Page 21: 595.0x842.0, text objects: 0, tables: 0
+  Page 22: 595.0x842.0, text objects: 1477, tables: 0
+  Page 23: 595.0x842.0, text objects: 1312, tables: 0
+  Page 24: 595.0x842.0, text objects: 0, tables: 0
+  Page 25: 595.0x842.0, text objects: 1822, tables: 0
+  Page 26: 595.0x842.0, text objects: 635, tables: 0
+  Page 27: 595.0x842.0, text objects: 0, tables: 0
+
+TEXT STATISTICS:
+  Total characters: 23996
+  Total lines: 493
+
+PATTERNS FOUND:
+  name_patterns: 77 matches
+    Examples: Ley Orgánica, María Eugenia Herrero
+Dr, Código Electoral
+Provincial, Francisco Javier González Juez Electoral
+Junior Juzgado Civil, Fiscal Electoral
+  party_keywords: 46 matches
+    Examples: ALIANZA, MOVIMIENTO, Alianza, PARTIDO, Partido
+  positions: 28 matches
+    Examples: Secretario, INTENDENTE
+  electoral_terms: 4 matches
+    Examples: LISTA
+  numbers_in_sequence: 657 matches
+    Examples: 775, 990, 37, 8, 276799
+  uppercase_words: 656 matches
+    Examples: RODRIGUEZ, CORRENTINO, VISTO, ELISABET, CRISTINA
+  phone_patterns: 27 matches
+    Examples: 276799,  276810,  277668, 277707,  276650
+
+STRUCTURE ANALYSIS:
+  Table-like lines: 324
+  Lines with numbers: 233
+  Lines with capitals: 405
+  Blank lines: 19
+
+CANDIDATE-LIKE PATTERNS: 50
+
+SAMPLE TEXT (first 500 chars):
+
+--- PAGE 1 ---
+*EXP - 276627/25*
+EXP 276627/25
+"CAMBIÁ SANTO TOMÉ S/ RECONOCIMIENTO DE ALIANZA (SANTO
+TOME) "
+N°473 Corrientes, 25 de Julio de 2025.-
+VISTO: Estos autos caratulados: "CAMBIÁ SANTO TOMÉ S/
+RECONOCIMIENTO DE ALIANZA (SANTO TOME).", Expte. N°
+276637/25
+RESULTA:
+Se presentan los apoderados de la Alianza de autos, solicitando la
+oficialización de los candidatos propuestos para los próximos comicios
+electorales.
+Obran glosadas las documentales e informes solicitados y el Dictamen
+de l
+
+----------------------------------------
+
+============================================================
+MUNICIPALITY: Capital
+============================================================
+STATUS: EXTRACTION SUCCESSFUL
+PAGES: 36
+  Page 1: 595.0x842.0, text objects: 1494, tables: 0
+  Page 2: 595.0x842.0, text objects: 1401, tables: 0
+  Page 3: 595.0x842.0, text objects: 0, tables: 0
+  Page 4: 595.0x842.0, text objects: 1491, tables: 0
+  Page 5: 595.0x842.0, text objects: 1535, tables: 0
+  Page 6: 595.0x842.0, text objects: 0, tables: 0
+  Page 7: 595.0x842.0, text objects: 1527, tables: 0
+  Page 8: 595.0x842.0, text objects: 1528, tables: 0
+  Page 9: 595.0x842.0, text objects: 0, tables: 0
+  Page 10: 595.0x842.0, text objects: 1518, tables: 0
+  Page 11: 595.0x842.0, text objects: 1529, tables: 0
+  Page 12: 595.0x842.0, text objects: 0, tables: 0
+  Page 13: 595.0x842.0, text objects: 1548, tables: 0
+  Page 14: 595.0x842.0, text objects: 1553, tables: 0
+  Page 15: 595.0x842.0, text objects: 0, tables: 0
+  Page 16: 595.0x842.0, text objects: 1503, tables: 0
+  Page 17: 595.0x842.0, text objects: 1504, tables: 0
+  Page 18: 595.0x842.0, text objects: 0, tables: 0
+  Page 19: 595.0x842.0, text objects: 1557, tables: 0
+  Page 20: 595.0x842.0, text objects: 1280, tables: 0
+  Page 21: 595.0x842.0, text objects: 0, tables: 0
+  Page 22: 595.0x842.0, text objects: 1458, tables: 0
+  Page 23: 595.0x842.0, text objects: 1483, tables: 0
+  Page 24: 595.0x842.0, text objects: 0, tables: 0
+  Page 25: 595.0x842.0, text objects: 1549, tables: 0
+  Page 26: 595.0x842.0, text objects: 1407, tables: 0
+  Page 27: 595.0x842.0, text objects: 0, tables: 0
+  Page 28: 595.0x842.0, text objects: 1478, tables: 0
+  Page 29: 595.0x842.0, text objects: 1452, tables: 0
+  Page 30: 595.0x842.0, text objects: 0, tables: 0
+  Page 31: 595.0x842.0, text objects: 1891, tables: 0
+  Page 32: 595.0x842.0, text objects: 968, tables: 0
+  Page 33: 595.0x842.0, text objects: 0, tables: 0
+  Page 34: 595.0x842.0, text objects: 1462, tables: 0
+  Page 35: 595.0x842.0, text objects: 1457, tables: 0
+  Page 36: 595.0x842.0, text objects: 0, tables: 0
+
+TEXT STATISTICS:
+  Total characters: 36435
+  Total lines: 753
+
+PATTERNS FOUND:
+  name_patterns: 187 matches
+    Examples: Secretario Electoral
+Juzgado Civil, Sebastián Alejandro, Juzgado Civil, Gabriela Solange, Comercial
+Dr
+  party_keywords: 52 matches
+    Examples: ALIANZA, Alianza, PARTIDO, Partido, LISTA
+  positions: 38 matches
+    Examples: Secretario, INTENDENTE
+  electoral_terms: 4 matches
+    Examples: LISTA
+  numbers_in_sequence: 1168 matches
+    Examples: 775, 588, 36, 503, 54
+  uppercase_words: 956 matches
+    Examples: CANDIDATOS, CASTAÑARES, VARGAS, LEANDRO, ORELLANA
+  phone_patterns: 36 matches
+    Examples:  277277, 276720,  276720,  277670,  276839
+
+STRUCTURE ANALYSIS:
+  Table-like lines: 463
+  Lines with numbers: 369
+  Lines with capitals: 649
+  Blank lines: 25
+
+CANDIDATE-LIKE PATTERNS: 50
+
+SAMPLE TEXT (first 500 chars):
+
+--- PAGE 1 ---
+*EXP - 276649/25*
+EXP 276649/25
+"CAMBIÁ CORRIENTES S/ RECONOCIMIENTO DE ALIANZA
+(CAPITAL) "
+N.º 465 Corrientes, 25 de Julio de 2025.-
+VISTO: Estos autos caratulados: "CAMBIÁ CORRIENTES S/
+RECONOCIMIENTO DE ALIANZA (CAPITAL)", Expte. N° 276649/25;
+RESULTA:
+Se presentan los apoderados de la Alianza de autos, solicitando la
+oficialización de los candidatos propuestos para los próximos comicios
+electorales.
+Obran glosadas las documentales e informes solicitados y el Dictamen
+de la Sr
+
+----------------------------------------
+
+============================================================
+MUNICIPALITY: BELLA VISTA
+============================================================
+STATUS: EXTRACTION SUCCESSFUL
+PAGES: 16
+  Page 1: 595.0x842.0, text objects: 1492, tables: 0
+  Page 2: 595.0x842.0, text objects: 1138, tables: 0
+  Page 3: 595.0x842.0, text objects: 0, tables: 0
+  Page 4: 595.0x842.0, text objects: 1448, tables: 0
+  Page 5: 595.0x842.0, text objects: 1170, tables: 0
+  Page 6: 595.0x842.0, text objects: 0, tables: 0
+  Page 7: 595.0x842.0, text objects: 1520, tables: 0
+  Page 8: 595.0x842.0, text objects: 1120, tables: 0
+  Page 9: 595.0x842.0, text objects: 0, tables: 0
+  Page 10: 595.0x842.0, text objects: 1506, tables: 0
+  Page 11: 595.0x842.0, text objects: 1120, tables: 0
+  Page 12: 595.0x842.0, text objects: 0, tables: 0
+  Page 13: 595.0x842.0, text objects: 701, tables: 0
+  Page 14: 595.0x842.0, text objects: 1502, tables: 0
+  Page 15: 595.0x842.0, text objects: 899, tables: 0
+  Page 16: 595.0x842.0, text objects: 0, tables: 0
+
+TEXT STATISTICS:
+  Total characters: 14007
+  Total lines: 319
+
+PATTERNS FOUND:
+  name_patterns: 38 matches
+    Examples: Comercial
+Firmado, Ley Orgánica, Código Electoral
+Provincial, Junior
+Secretario Electoral
+Juzgado Civil, Francisco Javier González
+  party_keywords: 22 matches
+    Examples: PARTIDO, partido, ALIANZA, Alianza
+  positions: 13 matches
+    Examples: Secretario, INTENDENTE
+  numbers_in_sequence: 396 matches
+    Examples: 37, 8, 001, 36, 908
+  uppercase_words: 390 matches
+    Examples: VERON, RANGONI, ELISABET, GABRIELA, ARNALDO
+  phone_patterns: 17 matches
+    Examples: 276761,  276756,  276761, 276897,  277660
+
+STRUCTURE ANALYSIS:
+  Table-like lines: 176
+  Lines with numbers: 138
+  Lines with capitals: 270
+  Blank lines: 12
+
+CANDIDATE-LIKE PATTERNS: 50
+
+SAMPLE TEXT (first 500 chars):
+
+--- PAGE 1 ---
+*EXP - 276741/25*
+EXP 276741/25
+"VAMOS CORRIENTES S/ RECONOCIMIENTO DE ALIANZA (BELLA
+VISTA)"
+N.º 170 Corrientes, 21 de julio de 2025.
+VISTOS: Estos autos caratulados: "VAMOS CORRIENTES S/
+RECONOCIMIENTO DE ALIANZA (BELLA VISTA)", Expte. N° 276741/25
+RESULTA:
+Se presentan los apoderados de la Alianza de autos, solicitando la
+oficialización de los candidatos propuestos para los próximos comicios
+electorales.
+Obran glosadas las documentales e informes solicitados y el Dictamen
+de l
+
+----------------------------------------
+
+============================================================
+MUNICIPALITY: SALADAS
+============================================================
+STATUS: EXTRACTION SUCCESSFUL
+PAGES: 21
+  Page 1: 595.0x842.0, text objects: 1946, tables: 0
+  Page 2: 595.0x842.0, text objects: 860, tables: 0
+  Page 3: 595.0x842.0, text objects: 0, tables: 0
+  Page 4: 595.0x842.0, text objects: 1962, tables: 0
+  Page 5: 595.0x842.0, text objects: 776, tables: 0
+  Page 6: 595.0x842.0, text objects: 0, tables: 0
+  Page 7: 595.0x842.0, text objects: 1989, tables: 0
+  Page 8: 595.0x842.0, text objects: 772, tables: 0
+  Page 9: 595.0x842.0, text objects: 0, tables: 0
+  Page 10: 595.0x842.0, text objects: 1965, tables: 0
+  Page 11: 595.0x842.0, text objects: 678, tables: 0
+  Page 12: 595.0x842.0, text objects: 0, tables: 0
+  Page 13: 595.0x842.0, text objects: 1992, tables: 0
+  Page 14: 595.0x842.0, text objects: 740, tables: 0
+  Page 15: 595.0x842.0, text objects: 0, tables: 0
+  Page 16: 595.0x842.0, text objects: 1903, tables: 0
+  Page 17: 595.0x842.0, text objects: 404, tables: 0
+  Page 18: 595.0x842.0, text objects: 0, tables: 0
+  Page 19: 595.0x842.0, text objects: 1872, tables: 0
+  Page 20: 595.0x842.0, text objects: 828, tables: 0
+  Page 21: 595.0x842.0, text objects: 0, tables: 0
+
+TEXT STATISTICS:
+  Total characters: 18915
+  Total lines: 369
+
+PATTERNS FOUND:
+  name_patterns: 64 matches
+    Examples: Juzgado Civil, María Eugenia Herrero
+Dr, Juez Electoral
+Juzgado Civil, Comercial
+Dr, Secretario Electoral
+Juzgado Civil
+  party_keywords: 28 matches
+    Examples: PARTIDO, ALIANZA, Partido, Alianza
+  positions: 32 matches
+    Examples: Secretario, CONCEJAL, INTENDENTE
+  electoral_terms: 1 matches
+    Examples: SUPLENTE
+  numbers_in_sequence: 528 matches
+    Examples: 276798, 086, 277639, 37, 8
+  uppercase_words: 488 matches
+    Examples: COCERES, CRISTINA, VISTO, ELISABET, SABRINA
+  phone_patterns: 21 matches
+    Examples: 276798,  276798,  276714, 277639, 276784
+
+STRUCTURE ANALYSIS:
+  Table-like lines: 240
+  Lines with numbers: 186
+  Lines with capitals: 316
+  Blank lines: 15
+
+CANDIDATE-LIKE PATTERNS: 50
+
+SAMPLE TEXT (first 500 chars):
+
+--- PAGE 1 ---
+*EXP-276798/25*
+EXP 276798/25
+"ENCUENTRO POR CORRIENTES - ECO S/ RECONOCIMIENTO DE ALIANZA
+(SALADAS) "
+N.º 392 Corrientes, 24 de Julio de 2025.-
+VISTO: Estos autos caratulados: "ENCUENTRO POR CORRIENTES - ECO S/
+RECONOCIMIENTO DE ALIANZA (SALADAS)", Expte. N° 276798/25
+RESULTA:
+Se presentan los apoderados de la Alianza de autos, solicitando la oficialización
+de los candidatos propuestos para los próximos comicios electorales.
+Obran glosadas las documentales e informes solicitados
+
+----------------------------------------
+
+============================================================
+MUNICIPALITY: EMPEDRADO
+============================================================
+STATUS: EXTRACTION SUCCESSFUL
+PAGES: 40
+  Page 1: 595.0x842.0, text objects: 1447, tables: 0
+  Page 2: 595.0x842.0, text objects: 1087, tables: 0
+  Page 3: 595.0x842.0, text objects: 130, tables: 0
+  Page 4: 595.0x842.0, text objects: 1414, tables: 0
+  Page 5: 595.0x842.0, text objects: 2107, tables: 0
+  Page 6: 595.0x842.0, text objects: 130, tables: 0
+  Page 7: 595.0x842.0, text objects: 1389, tables: 0
+  Page 8: 595.0x842.0, text objects: 1918, tables: 0
+  Page 9: 595.0x842.0, text objects: 326, tables: 0
+  Page 10: 595.0x842.0, text objects: 130, tables: 0
+  Page 11: 595.0x842.0, text objects: 1448, tables: 0
+  Page 12: 595.0x842.0, text objects: 1968, tables: 0
+  Page 13: 595.0x842.0, text objects: 130, tables: 0
+  Page 14: 595.0x842.0, text objects: 1389, tables: 0
+  Page 15: 595.0x842.0, text objects: 2012, tables: 0
+  Page 16: 595.0x842.0, text objects: 126, tables: 0
+  Page 17: 595.0x842.0, text objects: 130, tables: 0
+  Page 18: 595.0x842.0, text objects: 1416, tables: 0
+  Page 19: 595.0x842.0, text objects: 2018, tables: 0
+  Page 20: 595.0x842.0, text objects: 130, tables: 0
+  Page 21: 595.0x842.0, text objects: 1474, tables: 0
+  Page 22: 595.0x842.0, text objects: 1852, tables: 0
+  Page 23: 595.0x842.0, text objects: 130, tables: 0
+  Page 24: 595.0x842.0, text objects: 1525, tables: 0
+  Page 25: 595.0x842.0, text objects: 1830, tables: 0
+  Page 26: 595.0x842.0, text objects: 332, tables: 0
+  Page 27: 595.0x842.0, text objects: 1087, tables: 1
+  Page 28: 595.0x842.0, text objects: 1507, tables: 0
+  Page 29: 595.0x842.0, text objects: 1285, tables: 0
+  Page 30: 595.0x842.0, text objects: 130, tables: 0
+  Page 31: 595.0x842.0, text objects: 1508, tables: 0
+  Page 32: 595.0x842.0, text objects: 1066, tables: 0
+  Page 33: 595.0x842.0, text objects: 130, tables: 0
+  Page 34: 595.0x842.0, text objects: 1525, tables: 0
+  Page 35: 595.0x842.0, text objects: 1828, tables: 0
+  Page 36: 595.0x842.0, text objects: 339, tables: 0
+  Page 37: 595.0x842.0, text objects: 893, tables: 0
+  Page 38: 595.0x842.0, text objects: 1456, tables: 0
+  Page 39: 595.0x842.0, text objects: 1512, tables: 0
+  Page 40: 595.0x842.0, text objects: 130, tables: 0
+
+TEXT STATISTICS:
+  Total characters: 44826
+  Total lines: 975
+
+PATTERNS FOUND:
+  name_patterns: 106 matches
+    Examples: Secretario Electoral
+Juzgado Civil, Junior
+Secretario Electoral
+Juzgado Civil, Fiscal Electoral, Francisco Javier González Juzgado Civil, Juzgado Civil
+  party_keywords: 58 matches
+    Examples: lista, ALIANZA, frente, Alianza, FRENTE
+  positions: 56 matches
+    Examples: concejal, Secretario, INTENDENTE
+  electoral_terms: 18 matches
+    Examples: SUPLENTE, lista, titular, elección
+  numbers_in_sequence: 1346 matches
+    Examples: 852, 36, 880, 679, 957
+  uppercase_words: 1558 matches
+    Examples: VALEGA, CANDIDATOS, ZUNILDA, REPUBLICA, ADRIANA
+  phone_patterns: 44 matches
+    Examples: 277658, 276775, 276785,  277658, 276735
+
+STRUCTURE ANALYSIS:
+  Table-like lines: 588
+  Lines with numbers: 476
+  Lines with capitals: 819
+  Blank lines: 42
+
+CANDIDATE-LIKE PATTERNS: 50
+
+SAMPLE TEXT (first 500 chars):
+
+--- PAGE 1 ---
+*EXP - 276735/25*
+EXP 276735/25
+"SOMOS EMPEDRADO S/ RECONOCIMIENTO DE ALIANZA (EMPEDRADO)"
+N° 463 Corrientes, 25 de Julio de 2025.-
+VISTO: Estos autos caratulados: "SOMOS EMPEDRADO S/
+RECONOCIMIENTO DE ALIANZA (EMPEDRADO)", Expte. N°
+276735/25;
+RESULTA:
+Se presentan los apoderados de la Alianza de autos, solicitando la
+oficialización de los candidatos propuestos para los próximos comicios
+electorales.
+Obran glosadas las documentales e informes solicitados y el Dictamen
+de la Sra.
+
+----------------------------------------
+
+============================================================
+MUNICIPALITY: ALVEAR
+============================================================
+STATUS: EXTRACTION SUCCESSFUL
+PAGES: 30
+  Page 1: 595.0x842.0, text objects: 1568, tables: 0
+  Page 2: 595.0x842.0, text objects: 1060, tables: 0
+  Page 3: 595.0x842.0, text objects: 0, tables: 0
+  Page 4: 595.0x842.0, text objects: 1563, tables: 0
+  Page 5: 595.0x842.0, text objects: 1042, tables: 0
+  Page 6: 595.0x842.0, text objects: 0, tables: 0
+  Page 7: 595.0x842.0, text objects: 1496, tables: 0
+  Page 8: 595.0x842.0, text objects: 1103, tables: 0
+  Page 9: 595.0x842.0, text objects: 0, tables: 0
+  Page 10: 595.0x842.0, text objects: 1521, tables: 0
+  Page 11: 595.0x842.0, text objects: 962, tables: 0
+  Page 12: 595.0x842.0, text objects: 0, tables: 0
+  Page 13: 595.0x842.0, text objects: 1559, tables: 0
+  Page 14: 595.0x842.0, text objects: 1111, tables: 0
+  Page 15: 595.0x842.0, text objects: 0, tables: 0
+  Page 16: 595.0x842.0, text objects: 1579, tables: 0
+  Page 17: 595.0x842.0, text objects: 1078, tables: 0
+  Page 18: 595.0x842.0, text objects: 0, tables: 0
+  Page 19: 595.0x842.0, text objects: 1512, tables: 0
+  Page 20: 595.0x842.0, text objects: 936, tables: 0
+  Page 21: 595.0x842.0, text objects: 0, tables: 0
+  Page 22: 595.0x842.0, text objects: 1506, tables: 0
+  Page 23: 595.0x842.0, text objects: 937, tables: 0
+  Page 24: 595.0x842.0, text objects: 0, tables: 0
+  Page 25: 595.0x842.0, text objects: 1369, tables: 0
+  Page 26: 595.0x842.0, text objects: 1252, tables: 0
+  Page 27: 595.0x842.0, text objects: 0, tables: 0
+  Page 28: 595.0x842.0, text objects: 1452, tables: 0
+  Page 29: 595.0x842.0, text objects: 1242, tables: 0
+  Page 30: 595.0x842.0, text objects: 0, tables: 0
+
+TEXT STATISTICS:
+  Total characters: 26673
+  Total lines: 596
+
+PATTERNS FOUND:
+  name_patterns: 76 matches
+    Examples: Comercial
+Firmado, Ley Orgánica, Código Electoral
+Provincial, Comercial
+Dr, Junior
+Secretario Electoral
+Juzgado Civil
+  party_keywords: 43 matches
+    Examples: ALIANZA, Alianza, FRENTE, partido, PARTIDO
+  positions: 25 matches
+    Examples: Secretario, INTENDENTE
+  numbers_in_sequence: 802 matches
+    Examples: 276885, 166, 086, 37, 8
+  uppercase_words: 722 matches
+    Examples: VARGAS, BEATRIZ, SOFIA, ASCH, SERGIO
+  phone_patterns: 30 matches
+    Examples:  277629, 276885, 276880, 277652,  276880
+
+STRUCTURE ANALYSIS:
+  Table-like lines: 339
+  Lines with numbers: 268
+  Lines with capitals: 502
+  Blank lines: 21
+
+CANDIDATE-LIKE PATTERNS: 50
+
+SAMPLE TEXT (first 500 chars):
+
+--- PAGE 1 ---
+*EXP - 276730/25*
+EXP 276730/25
+"LA LIBERTAD AVANZA S/ RECONOCIMIENTO DE ALIANZA (ALVEAR)"
+N.º 139 Corrientes, 21 de julio de 2025.
+VISTOS: Estos autos caratulados: "LA LIBERTAD AVANZA S/
+RECONOCIMIENTO DE ALIANZA (ALVEAR)", Expte. N° 276730/25
+RESULTA:
+Se presentan los apoderados de la Alianza de autos, solicitando la
+oficialización de los candidatos propuestos para los próximos comicios
+electorales.
+Obran glosadas las documentales e informes solicitados y el Dictamen
+de la Sra.
+
+----------------------------------------
+
+============================================================
+MUNICIPALITY: CARLOS PELLEGRINI
+============================================================
+STATUS: EXTRACTION SUCCESSFUL
+PAGES: 12
+  Page 1: 595.0x842.0, text objects: 1463, tables: 0
+  Page 2: 595.0x842.0, text objects: 907, tables: 0
+  Page 3: 595.0x842.0, text objects: 0, tables: 0
+  Page 4: 595.0x842.0, text objects: 1493, tables: 0
+  Page 5: 595.0x842.0, text objects: 917, tables: 0
+  Page 6: 595.0x842.0, text objects: 0, tables: 0
+  Page 7: 595.0x842.0, text objects: 1450, tables: 0
+  Page 8: 595.0x842.0, text objects: 904, tables: 0
+  Page 9: 595.0x842.0, text objects: 0, tables: 0
+  Page 10: 595.0x842.0, text objects: 1476, tables: 0
+  Page 11: 595.0x842.0, text objects: 909, tables: 0
+  Page 12: 595.0x842.0, text objects: 0, tables: 0
+
+TEXT STATISTICS:
+  Total characters: 9817
+  Total lines: 231
+
+PATTERNS FOUND:
+  name_patterns: 28 matches
+    Examples: Ley Orgánica, Código Electoral
+Provincial, Fiscal Electoral, Francisco Javier González
+Junior
+Secretario Electoral
+Juzgado Civil, Deudores Alimentarios
+  party_keywords: 16 matches
+    Examples: ALIANZA, Alianza
+  positions: 12 matches
+    Examples: Secretario, INTENDENTE
+  numbers_in_sequence: 216 matches
+    Examples: 588, 37, 8, 22, 44
+  uppercase_words: 235 matches
+    Examples: PELLEGRINI, VISTO, JOSE, ROGOZINSKI, POR
+  phone_patterns: 12 matches
+    Examples:  276715,  276643, 276791,  276791,  276760
+
+STRUCTURE ANALYSIS:
+  Table-like lines: 121
+  Lines with numbers: 90
+  Lines with capitals: 190
+  Blank lines: 9
+
+CANDIDATE-LIKE PATTERNS: 50
+
+SAMPLE TEXT (first 500 chars):
+
+--- PAGE 1 ---
+*EXP - 276760/25*
+EXP 276760/25
+"VAMOS PELLEGRINI S/ RECONOCIMIENTO DE ALIANZA (CARLOS
+PELLEGRINI)"
+N.º 430 Corrientes, 25 de julio de 2025.
+VISTOS: Estos autos caratulados: "VAMOS PELLEGRINI S/
+RECONOCIMIENTO DE ALIANZA (CARLOS PELLEGRINI)", Expte. N°
+276760/25
+RESULTA:
+Se presentan los apoderados de la Alianza de autos, solicitando la
+oficialización de los candidatos propuestos para los próximos comicios
+electorales.
+Obran glosadas las documentales e informes solicitados y el D
+
+----------------------------------------

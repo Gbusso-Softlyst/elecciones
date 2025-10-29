@@ -1,0 +1,28 @@
+{
+  "BONPLAND": [
+    {
+      "nombre_completo": "ANTONIO CÉSAR\n    HERRERA",
+      "dni": "22322916",
+      "categoria": "INTENDENTE",
+      "partido": "NUEVA ALIANZA BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "LAUTARO GABRIEL HERRERA AVALOS",
+      "dni": "39194568",
+      "categoria": "VICEINTENDENTE",
+      "partido": "NUEVA ALIANZA BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "DAN EMMANUEL VERA",
+      "dni": "33845302",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "NUEVA ALIANZA BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 1
+    }
+  ]
+}

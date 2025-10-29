@@ -1,0 +1,40 @@
+{
+  "table_name": "elecciones_data",
+  "columns": {
+    "id": "INTEGER PRIMARY KEY AUTOINCREMENT",
+    "archivo_origen": "VARCHAR(255)",
+    "fecha_importacion": "DATETIME DEFAULT CURRENT_TIMESTAMP",
+    "Mesa": "INTEGER",
+    "Municipio": "VARCHAR(255)",
+    "Circuito": "VARCHAR(255)",
+    "Escuela": "VARCHAR(255)",
+    "Partido": "VARCHAR(255)",
+    "Gobernador": "INTEGER",
+    "Porcentaje": "VARCHAR(255)",
+    "Senadores": "INTEGER",
+    "Porcentaje.1": "VARCHAR(255)",
+    "Diputados": "INTEGER",
+    "Porcentaje.2": "VARCHAR(255)",
+    "Intendente": "INTEGER",
+    "Porcentaje.3": "VARCHAR(255)",
+    "Concejales": "INTEGER",
+    "Porcentaje.4": "VARCHAR(255)"
+  },
+  "common_csv_columns": [
+    "Mesa",
+    "Municipio",
+    "Circuito",
+    "Escuela",
+    "Partido",
+    "Gobernador",
+    "Porcentaje",
+    "Senadores",
+    "Porcentaje.1",
+    "Diputados",
+    "Porcentaje.2",
+    "Intendente",
+    "Porcentaje.3",
+    "Concejales",
+    "Porcentaje.4"
+  ]
+}

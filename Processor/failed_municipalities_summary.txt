@@ -1,0 +1,162 @@
+=== FAILED MUNICIPALITIES - IMPROVED EXTRACTION RESULTS ===
+
+OVERALL STATISTICS:
+  Municipalities processed: 9
+  Successful extractions: 1
+  Total candidates extracted: 10
+
+
+============================================================
+MUNICIPALITY: BONPLAND
+============================================================
+Status: FAILED
+Total candidates: 0
+
+Alliances (6):
+  - VAMOS CORRIENTES
+  - LA LIBERTAD AVANZA
+  - LIMPIAR CORRIENTES - BONPLAND
+  - UNIDOS POR BONPLAND
+  - NUEVA ALIANZA BONPLAND
+  - ENCUENTRO POR CORRIENTES - ECO
+
+Candidates by position:
+
+============================================================
+MUNICIPALITY: GOYA
+============================================================
+Status: SUCCESS
+Total candidates: 10
+
+Alliances (5):
+  - VAMOS CORRIENTES
+  - CAMBIÁ GOYA
+  - GOYA NOS UNE
+  - LA LIBERTAD AVANZA
+  - PRIMERO GOYA - GOYA
+
+Candidates by position:
+  CONCEJAL_TITULAR (2):
+    1. GABRIELA ITATÍ REFOJOS (DNI: 20.780.115)
+    2. VIVIANA CRISTINA CANAPARRO (DNI: 17.644.477)
+  CONCEJAL_SUPLENTE (8):
+    1. JOSÉ FÉLIX “NENIN” ENRIQUEZ (DNI: 25.482.891)
+    2. NAZARENA LILIAN NAGEL (DNI: 44.088.977)
+    3. RAÚL ALBERTO ORSO (DNI: 17.727.805)
+    ... and 5 more
+
+============================================================
+MUNICIPALITY: SANTO TOME
+============================================================
+Status: FAILED
+Total candidates: 0
+
+Alliances (6):
+  - VAMOS CORRIENTES
+  - ENCUENTRO POR CORRIENTES - ECO +
+RENACER CORRENTINO
+  - ENCUENTRO POR CORRIENTES - ECO + RENACER CORRENTINO
+  - PRIMERO SANTO TOMÉ
+  - CAMBIÁ SANTO TOMÉ
+  - LA LIBERTAD AVANZA
+
+Candidates by position:
+
+============================================================
+MUNICIPALITY: Capital
+============================================================
+Status: FAILED
+Total candidates: 0
+
+Alliances (5):
+  - VAMOS CORRIENTES
+  - LA LIBERTAD AVANZA
+  - CAMBIÁ CORRIENTES
+  - LIMPIAR CORRIENTES - CORRIENTES
+  - ENCUENTRO POR CORRIENTES - ECO
+
+Candidates by position:
+
+============================================================
+MUNICIPALITY: BELLA VISTA
+============================================================
+Status: FAILED
+Total candidates: 0
+
+Alliances (4):
+  - VAMOS CORRIENTES
+  - BELLA VISTA PUEDE MAS
+  - LA LIBERTAD AVANZA
+  - ENCUENTRO POR CORRIENTES - ECO
+
+Candidates by position:
+
+============================================================
+MUNICIPALITY: SALADAS
+============================================================
+Status: FAILED
+Total candidates: 0
+
+Alliances (5):
+  - VAMOS CORRIENTES
+  - JUNTOS POR SALADAS
+  - PRIMERO SALADAS
+  - ENCUENTRO POR CORRIENTES - ECO
+  - LA LIBERTAD AVANZA
+
+Candidates by position:
+
+============================================================
+MUNICIPALITY: EMPEDRADO
+============================================================
+Status: FAILED
+Total candidates: 0
+
+Alliances (9):
+  - SOMOS EMPEDRADO
+  - VAMOS CORRIENTES
+  - EMPEDRADO NOS UNE
+  - UNIDAD CORRENTINA DE
+EMPEDRADO
+  - CAMBIÁ EMPEDRADO
+  - N° 302 Corrientes, 22 de Julio de 2025.-
+VISTO: Estos autos caratulados: “ENCUENTRO POR CORRIENTES (ECO)
+  - PRIMERO EMPEDRADO
+  - LA LIBERTAD AVANZA
+  - N° 449 Corrientes, 25 de Julio de 2025.-
+VISTO: Estos autos caratulados: “EMPEDRADO NOS UNE
+
+Candidates by position:
+
+============================================================
+MUNICIPALITY: ALVEAR
+============================================================
+Status: FAILED
+Total candidates: 0
+
+Alliances (7):
+  - VAMOS CORRIENTES
+  - LA LIBERTAD AVANZA
+  - VAMOS ALVEAR
+  - ALVEAR CON VOS
+  - FRENTE VECINAL ALVEARENSE
+  - ENCUENTRO POR CORRIENTES - ECO
+  - PRIMERO ALVEAR
+
+Candidates by position:
+
+============================================================
+MUNICIPALITY: CARLOS PELLEGRINI
+============================================================
+Status: FAILED
+Total candidates: 0
+
+Alliances (5):
+  - LIMPIAR CORRIENTES - CARLOS PELLEGRINI
+  - ENCUENTRO POR CORRIENTES - ECO
+  - LIMPIAR CORRIENTES – CARLOS
+PELLEGRINI
+  - VAMOS PELLEGRINI
+  - LA LIBERTAD AVANZA
+
+Candidates by position:

@@ -1,0 +1,604 @@
+[
+  {
+    "nombre_completo": "Beck, Delia Marcela",
+    "dni": "",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "VICE INTENDENTE",
+    "partido": "ENCUENTRO POR CORRIENTES - ECO"
+  },
+  {
+    "nombre_completo": "Britez, Cintia Vanessa",
+    "dni": "34205055",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Buera, Arturo Miguel",
+    "dni": "16882310",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Campodonio, Luciana Itatí",
+    "dni": "45527235",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Coutinho Da Silva, Alicia Itatí",
+    "dni": "30094573",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "INTENDENTE",
+    "partido": "ENCUENTRO POR CORRIENTES - ECO"
+  },
+  {
+    "nombre_completo": "Gómez, Paola Soledad",
+    "dni": "28856765",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Palacios, Guido Ramón",
+    "dni": "34681126",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Para La Categoría De Vice Intendente A La Sra Gómez, Eliana Karina",
+    "dni": "27284032",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Piedrabuena, Olga Noemí",
+    "dni": "17781535",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Ponce, Librada Ramona",
+    "dni": "41627089",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Ponce, Rafael Antonio",
+    "dni": "23135342",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Quintana, Claudia Yanina",
+    "dni": "36192671",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Ramírez, Mónica Beatriz",
+    "dni": "27446532",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Rodríguez, Rogelio Orlando",
+    "dni": "22835691",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Rojas, Agapita Itatí",
+    "dni": "36028812",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Romero, Roberto Carlos",
+    "dni": "20090243",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Silva, Roberto Carlos",
+    "dni": "22921620",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Sánchez, José Clemente",
+    "dni": "26256634",
+    "municipio": "ESTACION TORRENT",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Aguirre, Gladys Yolanda",
+    "dni": "20486232",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Baez, Elizabeth Andrea",
+    "dni": "20185794",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Barreto, Ana María",
+    "dni": "24288301",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Caballero, Jorge Daniel",
+    "dni": "25159840",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Cabrera, Carlos Alexis",
+    "dni": "33808514",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Cabrera, Roxana Noemí",
+    "dni": "39778027",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Cuenca, Yessica Noemi",
+    "dni": "37065556",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Duarte, Florencia Elmidia",
+    "dni": "16549774",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Enrique Gabriela Marisol",
+    "dni": "31379494",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Esquivel, Ariel Alejandro",
+    "dni": "23383130",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Esquivel, Raúl Ernesto",
+    "dni": "33808502",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Gómez, Carmen Itatí",
+    "dni": "36026020",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Ibarra, Reinaldo Luis",
+    "dni": "46773515",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Irala, Carlos Ariel",
+    "dni": "32933701",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "López, Griselda Alicia",
+    "dni": "36305280",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Maciel, Orlando Ramón",
+    "dni": "26197645",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Miranda, Olga Soledad",
+    "dni": "36305391",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Niella, Oscar Feliciano",
+    "dni": "22178350",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Perez, Sandro Jabier",
+    "dni": "24747428",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "INTENDENTE",
+    "partido": "LA LIBERTAD AVANZA"
+  },
+  {
+    "nombre_completo": "Scala, Miguel Angel",
+    "dni": "29379329",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Torres, Lorenzo Miguel Angel",
+    "dni": "24795330",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Velázquez, Jonatan José",
+    "dni": "33641572",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "CONCEJAL",
+    "partido": "CAMBIÁ PALMAR GRANDE"
+  },
+  {
+    "nombre_completo": "Vidal, Noemí Adriana",
+    "dni": "22680842",
+    "municipio": "PALMAR GRANDE",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Aguirre, Sergio Daniel",
+    "dni": "44000116",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Arizaga, Lidia Ana",
+    "dni": "22495960",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Báez, Vicente Héctor",
+    "dni": "16391030",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Cardozo, Oscar Carlos",
+    "dni": "30036835",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Cerdán, Cristian Andrés",
+    "dni": "41507763",
+    "municipio": "RAMADA PASO",
+    "categoria": "VICE INTENDENTE",
+    "partido": "VAMOS CORRIENTES-RAMADA PASO"
+  },
+  {
+    "nombre_completo": "Gonzalez, Juan Miguel",
+    "dni": "31098307",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "González, Denia Solange",
+    "dni": "28089663",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "González, Jesica De Los Milagros",
+    "dni": "42735422",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Lezcano, Daniel",
+    "dni": "27525315",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "López, Juana Graciela",
+    "dni": "12563200",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Martinez, Benito Ramón",
+    "dni": "27230859",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Ojeda, Rocio Yamila",
+    "dni": "40284561",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Pereira, César Miguel",
+    "dni": "23962141",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Puyol, Salvador Arturo",
+    "dni": "24045898",
+    "municipio": "RAMADA PASO",
+    "categoria": "INTENDENTE",
+    "partido": "VAMOS CORRIENTES-RAMADA PASO"
+  },
+  {
+    "nombre_completo": "Pérez, José",
+    "dni": "11365753",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Pérez, Keren Oriana",
+    "dni": "46096425",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Quintana, Sara",
+    "dni": "12819326",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Rivero, Víctor Horacio",
+    "dni": "42734454",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Sanabria, Gabriela Celeste",
+    "dni": "44198590",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Sosa, Leandra Celeste",
+    "dni": "28244184",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Sotelo, Mercedes Adriana",
+    "dni": "37586072",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Talavera, Edith Maribel",
+    "dni": "36028042",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Valenzuela, Edgardo Octavio",
+    "dni": "27609650",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Valenzuela, Liliana Beatriz",
+    "dni": "20789477",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Valenzuela, Mirna Clarisa",
+    "dni": "37884830",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Vargas, Milciades",
+    "dni": "37884802",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Vedoya, Natalia Soledad",
+    "dni": "32294823",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Villarreal, Miguel",
+    "dni": "7515320",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Vázquez, Luis Fernando",
+    "dni": "40283154",
+    "municipio": "RAMADA PASO",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Acosta, Camila Valentina",
+    "dni": "43206428",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Azcona, Belen",
+    "dni": "41628404",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Azcona, Fatima Lujan",
+    "dni": "42739695",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Benitez, Malena Constanza",
+    "dni": "35435091",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Espindola, Horacio Fabian",
+    "dni": "37328072",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Garrido, Enso Luis Rossendo",
+    "dni": "26428409",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Gonzalez, Ailin Yanet",
+    "dni": "40701200",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Martinez, Nancy Natividad",
+    "dni": "33801992",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "VICE INTENDENTE",
+    "partido": "UNIDOS POR APIPE"
+  },
+  {
+    "nombre_completo": "Monoff, Armando Javier",
+    "dni": "46144421",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Mustafa, Jorge Luis",
+    "dni": "21365004",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "CONCEJAL",
+    "partido": "UNIDOS POR APIPE"
+  },
+  {
+    "nombre_completo": "Para La Categoría De Vice Intendente Al Sr Nuñez, Hector Hernan",
+    "dni": "23673164",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "",
+    "partido": ""
+  },
+  {
+    "nombre_completo": "Schlender, Harnilda",
+    "dni": "10935053",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "CONCEJAL",
+    "partido": "UNIDOS POR APIPE"
+  },
+  {
+    "nombre_completo": "Solis, Julio Cesar",
+    "dni": "25186599",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "CONCEJAL",
+    "partido": "UNIDOS POR APIPE"
+  },
+  {
+    "nombre_completo": "Toledo, Abdon",
+    "dni": "16404623",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "INTENDENTE",
+    "partido": "UNIDOS POR APIPE"
+  },
+  {
+    "nombre_completo": "Valenzuela, Dorcas Jesica",
+    "dni": "32390967",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "CONCEJAL",
+    "partido": "UNIDOS POR APIPE"
+  },
+  {
+    "nombre_completo": "Zalazar, Miguel Angel",
+    "dni": "17906745",
+    "municipio": "San Antonio Apipe Grande",
+    "categoria": "",
+    "partido": ""
+  }
+]

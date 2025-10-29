@@ -1,0 +1,32 @@
+{
+  "timestamp": "2025-09-04",
+  "total_candidates": 0,
+  "municipalities": {
+    "ESTACION TORRENT": {
+      "pdf_file": "ESTACION TORRENT_candidatos.pdf",
+      "candidates_found": 0,
+      "candidates": []
+    },
+    "PALMAR GRANDE": {
+      "pdf_file": "PALMAR GRANDE_candidatos.pdf",
+      "candidates_found": 0,
+      "candidates": []
+    },
+    "RAMADA PASO": {
+      "pdf_file": "RAMADA PASO_candidatos.pdf",
+      "candidates_found": 0,
+      "candidates": []
+    },
+    "San Antonio Apipe Grande": {
+      "pdf_file": "San Antonio Apipe Grande_candidatos.pdf",
+      "candidates_found": 0,
+      "candidates": []
+    }
+  },
+  "summary": {
+    "successful": 0,
+    "failed": 4,
+    "total_files": 4
+  },
+  "all_candidates": []
+}

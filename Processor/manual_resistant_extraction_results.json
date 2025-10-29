@@ -1,0 +1,980 @@
+{
+  "timestamp": "2025-09-04",
+  "municipalities": {
+    "ESTACION TORRENT": {
+      "pdf_file": "ESTACION TORRENT_candidatos.pdf",
+      "candidates": [
+        {
+          "nombre_completo": "Coutinho Da Silva",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Alicia Itat",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Delia Marcela",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Paola Soledad",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Eliana Karina",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "BRITEZ",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Cintia Vanessa",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Rogelio Orlando",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "ROMERO",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Roberto Carlos",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Agapita Itat",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "CLEMENTE",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Nica Beatriz",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "CAMPODONIO",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Luciana Itat",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "PALACIOS",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "GUIDO RAM",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Rafael Antonio",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Piedrabuena",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "OLGA NOEM",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "ESTACION TORRENT",
+          "extraction_method": "parse_text_name_only"
+        }
+      ],
+      "count": 20
+    },
+    "PALMAR GRANDE": {
+      "pdf_file": "PALMAR GRANDE_candidatos.pdf",
+      "candidates": [
+        {
+          "nombre_completo": "Sandro Jabier",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Torres",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Lorenzo Miguel Angel",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Morales",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Roberto",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Ricardo Agust",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Altamirano",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Jorge Rub",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Niella",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Oscar Feliciano",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Jonatan Jos",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Firmado",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Francisco Javier Gonz",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Junior Secretario Electoral Juzgado Civil",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Comercial",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Corrientes",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Eugenia Herrero Juez Electoral Juzgado Civil",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Elecotral",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "HERRERO Maria Eugenia JUEZ",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Juzgado Civil",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Comercial Nro",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "GONZALEZ JUNIOR Francisco Javier SECRETARIA",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "La Libertad Avanza",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Reconocimiento De Alianza",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Palmar Grande",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "RESULTA",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Alianza",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Dictamen",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Fiscal Electoral",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Candidatos",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Considerando",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Efectuado",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "PALMAR GRANDE",
+          "extraction_method": "parse_text_name_only"
+        }
+      ],
+      "count": 32
+    },
+    "RAMADA PASO": {
+      "pdf_file": "RAMADA PASO_candidatos.pdf",
+      "candidates": [
+        {
+          "nombre_completo": "Salvador Arturo",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "RAMADA PASO",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Cristian Andr",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "RAMADA PASO",
+          "extraction_method": "parse_text_name_only"
+        }
+      ],
+      "count": 2
+    },
+    "San Antonio Apipe Grande": {
+      "pdf_file": "San Antonio Apipe Grande_candidatos.pdf",
+      "candidates": [
+        {
+          "nombre_completo": "Toledo, Abdon",
+          "dni": "16404623",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "manual_pattern_dni"
+        },
+        {
+          "nombre_completo": "Martinez, Nancy Natividad",
+          "dni": "33801992",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "manual_pattern_dni"
+        },
+        {
+          "nombre_completo": "Mustafa, Jorge Luis",
+          "dni": "21365004",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "manual_pattern_dni"
+        },
+        {
+          "nombre_completo": "Schlender, Harnilda",
+          "dni": "10935053",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "manual_pattern_dni"
+        },
+        {
+          "nombre_completo": "Solis, Julio Cesar",
+          "dni": "25186599",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "manual_pattern_dni"
+        },
+        {
+          "nombre_completo": "Valenzuela, Dorcas Jesica",
+          "dni": "32390967",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "manual_pattern_dni"
+        },
+        {
+          "nombre_completo": "DOMINGUEZ",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Geronimo Andres",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "ROMERO",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Jorge Daniel",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "GONZALEZ",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Mario Ramon",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "TOLEDO",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "MARTINEZ",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Nancy Natividad",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "AZCONA",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "ACOSTA",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Camila Valentina",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Ocampo Benitez",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Romina Natalia",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "Ramon Eladio",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "ZAPALLITO",
+          "dni": "NO_DNI_FOUND",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "parse_text_name_only"
+        },
+        {
+          "nombre_completo": "TOLEDO",
+          "dni": "16404623",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "manual_specific_name"
+        },
+        {
+          "nombre_completo": "MARTINEZ",
+          "dni": "33801992",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "manual_specific_name"
+        },
+        {
+          "nombre_completo": "MUSTAFA",
+          "dni": "21365004",
+          "municipio": "San Antonio Apipe Grande",
+          "extraction_method": "manual_specific_name"
+        }
+      ],
+      "count": 25
+    }
+  },
+  "all_candidates": [
+    {
+      "nombre_completo": "Coutinho Da Silva",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Alicia Itat",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Delia Marcela",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Paola Soledad",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Eliana Karina",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "BRITEZ",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Cintia Vanessa",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Rogelio Orlando",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "ROMERO",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Roberto Carlos",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Agapita Itat",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "CLEMENTE",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Nica Beatriz",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "CAMPODONIO",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Luciana Itat",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "PALACIOS",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "GUIDO RAM",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Rafael Antonio",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Piedrabuena",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "OLGA NOEM",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "ESTACION TORRENT",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Sandro Jabier",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Torres",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Lorenzo Miguel Angel",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Morales",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Roberto",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Ricardo Agust",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Altamirano",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Jorge Rub",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Niella",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Oscar Feliciano",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Jonatan Jos",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Firmado",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Francisco Javier Gonz",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Junior Secretario Electoral Juzgado Civil",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Comercial",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Corrientes",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Eugenia Herrero Juez Electoral Juzgado Civil",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Elecotral",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "HERRERO Maria Eugenia JUEZ",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Juzgado Civil",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Comercial Nro",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "GONZALEZ JUNIOR Francisco Javier SECRETARIA",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "La Libertad Avanza",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Reconocimiento De Alianza",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Palmar Grande",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "RESULTA",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Alianza",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Dictamen",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Fiscal Electoral",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Candidatos",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Considerando",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Efectuado",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "PALMAR GRANDE",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Salvador Arturo",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "RAMADA PASO",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Cristian Andr",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "RAMADA PASO",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Toledo, Abdon",
+      "dni": "16404623",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "manual_pattern_dni"
+    },
+    {
+      "nombre_completo": "Martinez, Nancy Natividad",
+      "dni": "33801992",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "manual_pattern_dni"
+    },
+    {
+      "nombre_completo": "Mustafa, Jorge Luis",
+      "dni": "21365004",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "manual_pattern_dni"
+    },
+    {
+      "nombre_completo": "Schlender, Harnilda",
+      "dni": "10935053",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "manual_pattern_dni"
+    },
+    {
+      "nombre_completo": "Solis, Julio Cesar",
+      "dni": "25186599",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "manual_pattern_dni"
+    },
+    {
+      "nombre_completo": "Valenzuela, Dorcas Jesica",
+      "dni": "32390967",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "manual_pattern_dni"
+    },
+    {
+      "nombre_completo": "DOMINGUEZ",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Geronimo Andres",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "ROMERO",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Jorge Daniel",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "GONZALEZ",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Mario Ramon",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "TOLEDO",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "MARTINEZ",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Nancy Natividad",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "AZCONA",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "ACOSTA",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Camila Valentina",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Ocampo Benitez",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Romina Natalia",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "Ramon Eladio",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "ZAPALLITO",
+      "dni": "NO_DNI_FOUND",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "parse_text_name_only"
+    },
+    {
+      "nombre_completo": "TOLEDO",
+      "dni": "16404623",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "manual_specific_name"
+    },
+    {
+      "nombre_completo": "MARTINEZ",
+      "dni": "33801992",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "manual_specific_name"
+    },
+    {
+      "nombre_completo": "MUSTAFA",
+      "dni": "21365004",
+      "municipio": "San Antonio Apipe Grande",
+      "extraction_method": "manual_specific_name"
+    }
+  ],
+  "total_candidates": 79
+}

@@ -1,0 +1,564 @@
+{
+  "COLONIA LIBERTAD": [
+    {
+      "nombre_completo": "CEROLENI JOAQUIN MARIO",
+      "dni": "27396358",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "LIMPIAR CORRIENTES",
+      "municipio": "COLONIA LIBERTAD",
+      "orden": 1
+    }
+  ],
+  "GOBERNADOR MARTINEZ": [
+    {
+      "nombre_completo": ", para la categoría de INTENDENTE al Sr. DUARTE, JUSTO ALFREDO",
+      "dni": "23228998",
+      "categoria": "INTENDENTE",
+      "partido": "LIMPIAR CORRIENTES -\nGOBERNADOR MARTÍNEZ",
+      "municipio": "GOBERNADOR MARTINEZ",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categoría de VICE INTENDENTE a la Sra. GALVEZ, NELIDA ESTER",
+      "dni": "14698977",
+      "categoria": "CANDIDATO",
+      "partido": "LIMPIAR CORRIENTES -\nGOBERNADOR MARTÍNEZ",
+      "municipio": "GOBERNADOR MARTINEZ",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "INSAURRALDE, WALTER ANTONIO",
+      "dni": "24115751",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "LIMPIAR CORRIENTES -\nGOBERNADOR MARTÍNEZ",
+      "municipio": "GOBERNADOR MARTINEZ",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "VILLANUEVA, EULALIA",
+      "dni": "10035382",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "LIMPIAR CORRIENTES -\nGOBERNADOR MARTÍNEZ",
+      "municipio": "GOBERNADOR MARTINEZ",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "ALDERETE, GUSTAVO EDGARDO",
+      "dni": "33065496",
+      "categoria": "CANDIDATO",
+      "partido": "LIMPIAR CORRIENTES -\nGOBERNADOR MARTÍNEZ",
+      "municipio": "GOBERNADOR MARTINEZ",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "CACERES, GABRIELA SOFIA",
+      "dni": "31971901",
+      "categoria": "CANDIDATO",
+      "partido": "LIMPIAR CORRIENTES -\nGOBERNADOR MARTÍNEZ",
+      "municipio": "GOBERNADOR MARTINEZ",
+      "orden": 2
+    },
+    {
+      "nombre_completo": ", para la categoría de INTENDENTE al Sr. CABRERA, BLAS",
+      "dni": "22315891",
+      "categoria": "INTENDENTE",
+      "partido": "ENCUENTRO POR CORRIENTES",
+      "municipio": "GOBERNADOR MARTINEZ",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categoría de VICE INTENDENTE al Sr. MACIEL, JUAN LEONARDO",
+      "dni": "32500091",
+      "categoria": "CANDIDATO",
+      "partido": "ENCUENTRO POR CORRIENTES",
+      "municipio": "GOBERNADOR MARTINEZ",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "MOLINA, ALEXANDER LUIS",
+      "dni": "46458991",
+      "categoria": "CANDIDATO",
+      "partido": "ENCUENTRO POR CORRIENTES",
+      "municipio": "GOBERNADOR MARTINEZ",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "IBARRA, MAYRA GISEL",
+      "dni": "36336437",
+      "categoria": "CANDIDATO",
+      "partido": "ENCUENTRO POR CORRIENTES",
+      "municipio": "GOBERNADOR MARTINEZ",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "PONCE, GASTON FERNANDO",
+      "dni": "42450280",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "ENCUENTRO POR CORRIENTES",
+      "municipio": "GOBERNADOR MARTINEZ",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "ALARCON, LUCIANA",
+      "dni": "38314559",
+      "categoria": "CANDIDATO",
+      "partido": "ENCUENTRO POR CORRIENTES",
+      "municipio": "GOBERNADOR MARTINEZ",
+      "orden": 2
+    }
+  ],
+  "MOCORETA": [
+    {
+      "nombre_completo": "para la categororía de VICE INTENDENTE a la Sra LOVATTO, STELA MARYS",
+      "dni": "14821085",
+      "categoria": "CANDIDATO",
+      "partido": "JUNTOS POR MOCORETÁ",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "PIRIZ, ROCIO CAROLINA",
+      "dni": "29183451",
+      "categoria": "CANDIDATO",
+      "partido": "JUNTOS POR MOCORETÁ",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "CABRERA, CECILIA ITATÍ",
+      "dni": "32924046",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "JUNTOS POR MOCORETÁ",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "TESONOTTE, ALCIDES FABIAN",
+      "dni": "22930410",
+      "categoria": "CANDIDATO",
+      "partido": "JUNTOS POR MOCORETÁ",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categoría de INTENDENTE al Sr. Percara, Luis Matías",
+      "dni": "34757406",
+      "categoria": "CANDIDATO",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categoría de VICE INTENDENTE a la Sra. Fonseca, Marta Ofelia",
+      "dni": "17258311",
+      "categoria": "CANDIDATO",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Zandona, Ricardo Javier",
+      "dni": "22455658",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "MOCORETA",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "Cañete, María Belén",
+      "dni": "40334516",
+      "categoria": "CANDIDATO",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Zanoni, Fabricio Alberto",
+      "dni": "35356911",
+      "categoria": "CANDIDATO",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Ibarrola, Ricardo José",
+      "dni": "31246318",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Sotelo, Laura Verónica",
+      "dni": "30903301",
+      "categoria": "CANDIDATO",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Bordigión, Nahuel",
+      "dni": "37155782",
+      "categoria": "CANDIDATO",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categoría de INTENDENTE al Sr. Tisocco, Marcelo Roberto",
+      "dni": "21683729",
+      "categoria": "CANDIDATO",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categororía de VICE INTENDENTE al Sr. Leguiza, Isidro Manuel",
+      "dni": "21063005",
+      "categoria": "CANDIDATO",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Sanabria, Xavier Daniel",
+      "dni": "32622956",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Panarotti, Patricia Inés",
+      "dni": "18098992",
+      "categoria": "CANDIDATO",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Fick, Aixa Marlene",
+      "dni": "40284268",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "MOCORETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Villalba, Ezequiel Rubén",
+      "dni": "33425942",
+      "categoria": "CANDIDATO",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "MOCORETA",
+      "orden": 0
+    }
+  ],
+  "PUEBLO LIBERTADOR": [
+    {
+      "nombre_completo": "para la categoría de INTENDENTE al Sr. Martínez, Timoteo Vicente",
+      "dni": "14916415",
+      "categoria": "CANDIDATO",
+      "partido": "ENCUENTRO POR CORRIENTES-ECO",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categoría de VICE INTENDENTE al Sr. Jazmín, Luis Salvador",
+      "dni": "32079347",
+      "categoria": "CANDIDATO",
+      "partido": "ENCUENTRO POR CORRIENTES-ECO",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Blanco, Griselda Marina",
+      "dni": "40283080",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "ENCUENTRO POR CORRIENTES-ECO",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categoría de INTENDENTE al Sr. Cañete, Raúl Antonio",
+      "dni": "8594451",
+      "categoria": "CANDIDATO",
+      "partido": "FRENTE UNIDOS POR LIBERTADOR",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Vega, Mariana Elizabeth",
+      "dni": "33322816",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "FRENTE UNIDOS POR LIBERTADOR",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Schmit, Jorge Osvaldo",
+      "dni": "21733606",
+      "categoria": "CANDIDATO",
+      "partido": "FRENTE UNIDOS POR LIBERTADOR",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Miño, Norberto Rubén",
+      "dni": "25650630",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "FRENTE UNIDOS POR LIBERTADOR",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Lugo, Flavia Graciela",
+      "dni": "40590391",
+      "categoria": "CANDIDATO",
+      "partido": "FRENTE UNIDOS POR LIBERTADOR",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categoría de INTENDENTE al Sr. Carrera, Nestor José",
+      "dni": "22069069",
+      "categoria": "CANDIDATO",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categoría de VICE INTENDENTE al Sr. Velázquez, Miguel Angel",
+      "dni": "11619276",
+      "categoria": "CANDIDATO",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Medina, Aldana Itatí",
+      "dni": "41335053",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Fernández, Francisco Javier",
+      "dni": "23699020",
+      "categoria": "CANDIDATO",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Ibañez, Daniela Alejandra",
+      "dni": "42791544",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Romero, Biviano Ignacio",
+      "dni": "13648208",
+      "categoria": "CANDIDATO",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Osorio Humberto",
+      "dni": "28400946",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 1
+    },
+    {
+      "nombre_completo": ". Miño Alejandra Rosana",
+      "dni": "23273053",
+      "categoria": "INTENDENTE",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Gamarra,Mirta Argentina",
+      "dni": "27888669",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "PUEBLO LIBERTADOR",
+      "orden": 1
+    }
+  ],
+  "PARADA PUCHETA": [
+    {
+      "nombre_completo": "para la categoría de INTENDENTE a la Sra. Pereyra, Rosa",
+      "dni": "18116750",
+      "categoria": "INTENDENTE",
+      "partido": "ENCUENTRO POR CORRIENTES-ECO",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categoría de VICE INTENDENTE al Sr. Romero Alberto",
+      "dni": "21607712",
+      "categoria": "INTENDENTE",
+      "partido": "ENCUENTRO POR CORRIENTES-ECO",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Espinoza, Elsa Olga",
+      "dni": "17877540",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "ENCUENTRO POR CORRIENTES-ECO",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Romero, Antonio",
+      "dni": "10405623",
+      "categoria": "CANDIDATO",
+      "partido": "ENCUENTRO POR CORRIENTES-ECO",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Altamirano, Perla Agostina",
+      "dni": "42737821",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "ENCUENTRO POR CORRIENTES-ECO",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categororía de VICE INTENDENTE a la Sra. Quintana, Mariana Analía Elisabet",
+      "dni": "37800799",
+      "categoria": "INTENDENTE",
+      "partido": "LIMPIAR CORRIENTES-PARADA PUCHETA",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Videla, Ramón Dario",
+      "dni": "34353448",
+      "categoria": "CANDIDATO",
+      "partido": "LIMPIAR CORRIENTES-PARADA PUCHETA",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Aguirre, Carmen Beatriz",
+      "dni": "25992368",
+      "categoria": "CANDIDATO",
+      "partido": "LIMPIAR CORRIENTES-PARADA PUCHETA",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Roda, Enrique Hugo",
+      "dni": "7881140",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "LIMPIAR CORRIENTES-PARADA PUCHETA",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Aguirre, Janina Marisel",
+      "dni": "37800784",
+      "categoria": "CANDIDATO",
+      "partido": "LIMPIAR CORRIENTES-PARADA PUCHETA",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categoría de INTENDENTE al Sr. Pérez, Juan Domingo",
+      "dni": "21607719",
+      "categoria": "INTENDENTE",
+      "partido": "UNIDOS",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categororía de VICE INTENDENTE a la Sra. Gómez, Sandra Rosana",
+      "dni": "22199454",
+      "categoria": "INTENDENTE",
+      "partido": "UNIDOS",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Seguro, Luis Alberto",
+      "dni": "18116677",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "UNIDOS",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Perez, Karen Nora Evelyn",
+      "dni": "40736001",
+      "categoria": "CANDIDATO",
+      "partido": "UNIDOS",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Piedrabuena, Jorge Rubén",
+      "dni": "23182294",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "UNIDOS",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Lopez, Eliana Magalí",
+      "dni": "41696395",
+      "categoria": "CANDIDATO",
+      "partido": "UNIDOS",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "para la categoría de INTENDENTE a la Sra. Osuna, Silvina Soledad",
+      "dni": "30384053",
+      "categoria": "INTENDENTE",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Romero, José Horacio",
+      "dni": "28594202",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Meza, Susana Beatriz",
+      "dni": "18587940",
+      "categoria": "CANDIDATO",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Monzon, Luis Antonio",
+      "dni": "29272718",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "PARADA PUCHETA",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "Ayala, Leticia Noemí",
+      "dni": "34468205",
+      "categoria": "CANDIDATO",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "PARADA PUCHETA",
+      "orden": 2
+    }
+  ]
+}

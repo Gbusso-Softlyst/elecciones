@@ -1,0 +1,502 @@
+[
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "MUCHAS ISLAS",
+    "Nombre": "ESCUELA Nº 793 NICASIO OJEDA",
+    "Domicilio": "   PARAJE MUCHAS ISLAS",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "COLONIA 3 DE ABRIL",
+    "Nombre": "ESCUELA Nº 790",
+    "Domicilio": "RUTA PROVINCIAL 27  ",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "COLONIA 3 DE ABRIL",
+    "Nombre": "ESCUELA Nº 706",
+    "Domicilio": "CAMINO VECINAL   4ª SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "COLONIA 3 DE ABRIL",
+    "Nombre": "ESCUELA Nº 692",
+    "Domicilio": "   de las cuatro bocas yendo a B.Vista km 27 hacia la izq camino vecinal 4,5 km cerca de F.M COMUNITARIA 3 DE ABRIL",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "COLONIA 3 DE ABRIL",
+    "Nombre": "ESCUELA Nº 450 OSCAR RUPERTO ALDERETE",
+    "Domicilio": "   cerca de la Esc. Agrot. 3 de Abril- C.A.P.",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "COLONIA 3 DE ABRIL",
+    "Nombre": "ESCUELA Nº 436 PADRE JORGE KLOSTER",
+    "Domicilio": "CAMINO VECINAL   ",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "LOMAS NORTE",
+    "Nombre": "ESCUELA Nº 20 JOSE FRANCISCO DE SAN MARTIN",
+    "Domicilio": "   1ª SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "LOMAS NORTE",
+    "Nombre": "ESCUELA Nº 19 VICTORIA CUEVAS CORREA",
+    "Domicilio": "   1RA. SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "CEBOLLAS",
+    "Nombre": "ESCUELA Nº 846",
+    "Domicilio": "RUTA NACIONAL 100  2º SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "DESMOCHADO",
+    "Nombre": "ESCUELA Nº 734 ABIGAIL PINTOS LOPEZ",
+    "Domicilio": "RUTA PROVINCIAL 18  4ª SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "COLONIA PROGRESO",
+    "Nombre": "ESCUELA Nº 452 PROVINCIA DE CORRIENTES",
+    "Domicilio": "RUTA PROVINCIAL 112  ",
+    "latitude": -28.6583598,
+    "longitude": -58.9553675,
+    "geocoded_address": "Ruta Provincial 112, Colonia Progreso, Municipio de Bella Vista, Departamento Bella Vista, Corrientes, Argentina",
+    "geocoded": true
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "DESMOCHADO",
+    "Nombre": "ESCUELA Nº 224 MARIA ALEGRE DE BEHR",
+    "Domicilio": "RUTA NACIONAl 23  4ª SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "CEBOLLAS",
+    "Nombre": "ESCUELA Nº 25 DON RAFAEL MONTIEL",
+    "Domicilio": "RUTA 100  2ª SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "JUAN DIAZ",
+    "Nombre": "ESCUELA Nº 23",
+    "Domicilio": "RUTA 117  ",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "SARANDI",
+    "Nombre": "ESCUELA Nº 37 CEFERINO NAMUNCURA",
+    "Domicilio": "   1ª SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "MARIA CARAPE",
+    "Nombre": "ESCUELA Nº 362",
+    "Domicilio": "   2º SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "BASUALDO",
+    "Nombre": "ESCUELA Nº 813 FRANCISCO PODESTA",
+    "Domicilio": "Ruta 77  2º SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "COLONIA PAIRIRI",
+    "Nombre": "ESCUELA Nº 574 ELOISA BENITEZ DE CASAFUS",
+    "Domicilio": "   2º SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "CAZADORES CORRENTINOS",
+    "Nombre": "ESCUELA Nº 572 CAZADORES CORRENTINOS",
+    "Domicilio": "   2DA. SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "PAGO LARGO",
+    "Nombre": "ESCUELA Nº 570 PAGO LARGO",
+    "Domicilio": "   2DA SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "EL CHAÑAR",
+    "Nombre": "ESCUELA Nº 316 EL CHAÑAR",
+    "Domicilio": "   EL CHAÑAR - 3ª SECC.",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "ESPINILLO",
+    "Nombre": "ESCUELA Nº 230 FRAY LUIS BELTRAN",
+    "Domicilio": "RUTA 126   PARAJE ESPINILLO - 2DA. SECC.",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "EMILIO R. CONI",
+    "Nombre": "ESCUELA Nº 220 BENITA G. DE MARTICORENA",
+    "Domicilio": "   PARAJE EMILIO R. CONI",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "ESTANCIA LA CAUTIVA",
+    "Nombre": "ESCUELA Nº 833",
+    "Domicilio": "   PARAJE - LA CAUTIVA",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "RINCON DE TUNAS",
+    "Nombre": "ESCUELA Nº 917 PEDRO ARZUAGA",
+    "Domicilio": "RUTA Nº127  RURAL PJE. RINCON DE TUNA - 2ª SECC.",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "EL CEIBO",
+    "Nombre": "ESCUELA Nº 250 JOSE FRANCISCO CANDIA",
+    "Domicilio": "RUTA PROVINCIAL 18  1ª SECCION RURAL (SUR) - PJE. EL CEIBO",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "ARROYO MAROTE",
+    "Nombre": "ESCUELA Nº 576         ARROYO   MAROTE ",
+    "Domicilio": "   PARAJE ARROYO MAROTE - 1ª SECC.",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "EL ZAPALLO",
+    "Nombre": "ESCUELA Nº 744 IRENE ROMERO",
+    "Domicilio": "   PARAJE ZAPALLO ",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "PALMAR GRANDE",
+    "Nombre": "ESCUELA Nº 414 PTE. HIPOLITO IRIGOYEN",
+    "Domicilio": "RUTA PROVINCIAL 13  PALMAR GRANDE",
+    "latitude": -27.9172116,
+    "longitude": -57.8738859,
+    "geocoded_address": "Ruta Provincial 13, Frontera, Municipio de Palmar Grande, Departamento General Paz, Corrientes, Argentina",
+    "geocoded": true
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "FRONTERA",
+    "Nombre": "ESCUELA Nº 494 CORONEL ANICETO MONZON",
+    "Domicilio": "RUTA PROVINCIAL 13  FRONTERA-PALMAR GRANDE",
+    "latitude": -27.9172116,
+    "longitude": -57.8738859,
+    "geocoded_address": "Ruta Provincial 13, Frontera, Municipio de Palmar Grande, Departamento General Paz, Corrientes, Argentina",
+    "geocoded": true
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "COSTA DE SANTA LUCIA",
+    "Nombre": "ESCUELA Nº 749 GERVASIO BLANCO",
+    "Domicilio": "   COSTA STA.LUCIA",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "TACUARAL",
+    "Nombre": "ESCUELA Nº 490 MARCELINO A.ELIZONDO",
+    "Domicilio": "Ruta Provincial  13  TACUARAL - 3RA SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "PUISOYE",
+    "Nombre": "ESCUELA Nº 848",
+    "Domicilio": "RUTA PROVINCIAL 13  PARAJE PUISOYE",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "EL ZAPALLO",
+    "Nombre": "ESCUELA Nº 60",
+    "Domicilio": "   PJE.ZAPALLO",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "CERRITO",
+    "Nombre": "ESCUELA Nº 492 ROGELIO BLANCO",
+    "Domicilio": "   4TA. SECCION - CERRITO",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "FERNANDEZ",
+    "Nombre": "ESCUELA Nº 56 ALEJANDRO MORLIO",
+    "Domicilio": "RUTA PROVINCIAL  13  FERNANDEZ GUAZU - 4TA.SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "LOMA ALTA",
+    "Nombre": "ESCUELA Nº 697",
+    "Domicilio": "RUTA PROVINCIAL 5  LOMA ALTA",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "CAPILLITA",
+    "Nombre": "ESCUELA Nº 488 CARLOS JULIO MAURIÑO",
+    "Domicilio": "RUTA PROVINCIAL 5  CAPILLITA ",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "PASO FLORENTIN",
+    "Nombre": "ESCUELA Nº 55",
+    "Domicilio": "Ruta Provincial  5  ",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "NUESTRA SEÑORA DEL ROSARIO DE CAA CATI",
+    "Nombre": "ESCUELA ESPECIAL Nº 23 JESUS DE LA MISERICORDIA",
+    "Domicilio": "BLANCO VEGA   ITATI ",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "SARANDI",
+    "Nombre": "ESCUELA Nº 567 PASO DE LAS PIEDRAS",
+    "Domicilio": "RUTA PROVINCIAL 141  1RA.SECCION CHACRAS - PASO DE LAS PIEDRAS",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "ITA IBATE",
+    "Nombre": "COLEGIO SECUNDARIO JULIA J. LOPEZ DE PEREZ",
+    "Domicilio": "9 DE JULIO Y URQUIZA   ",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "TACUARA CARENDY",
+    "Nombre": "EXTENSION AULICA QUE FUNCIONA EN LA ESCUELA Nº 804 (COL. SEC. JULIA J. LOPEZ DE PEREZ)",
+    "Domicilio": "   ESCUELA Nº804 JOSEFINA BLANCO DE ROMERO QUESADA",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "ITA IBATE",
+    "Nombre": "EXTENSION AULICA DE ADULTOS (COL. SEC. JULIA J. LOPEZ DE PEREZ)",
+    "Domicilio": "9 DE JULIO Y URQUIZA   COLEGIO SECUNDARIO JULIA JOAQUINA LÓPEZ DE PÉREZ EXTENSIÓN AÚLICA ADULTOS",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "VACA CUA",
+    "Nombre": "ESCUELA Nº 568",
+    "Domicilio": "RUTA PROVINCIAL 141  PARAJE VACA CUA",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "TALATY",
+    "Nombre": "ESCUELA PRIMARIA Nº 696 AVELINA SENA DE GOMEZ",
+    "Domicilio": "RUTA PROVINCIAL 13  TALATY",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "NUESTRA SEÑORA DEL ROSARIO DE CAA CATI",
+    "Nombre": "ESCUELA PRIM.P/ADOLESC.Y ADULTOS Nº 33 GDOR.B.GONZALEZ",
+    "Domicilio": "GORDIOLA NIELLA   entre las calles Monseñor Blanco Vega y Domingo F.Sarmiento",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "NUESTRA SEÑORA DEL ROSARIO DE CAA CATI",
+    "Nombre": "ESCUELA NORMAL ALMIRANTE GUILLERMO BROWN",
+    "Domicilio": "ITATI 555 SOL NACIENTE ",
+    "latitude": -27.7492398,
+    "longitude": -57.6197607,
+    "geocoded_address": "Escuela Normal Almirante Guillermo Brown, 555, Itatí, Sol Naciente, Municipio de Nuestra Señora del Rosario de Caá Catí, Departamento General Paz, Corrientes, 3407, Argentina",
+    "geocoded": true
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "NUESTRA SEÑORA DEL ROSARIO DE CAA CATI",
+    "Nombre": "EXTENSION AULICA DE ADULTOS (ESC. NORMAL ALMIRANTE G. BROWN)",
+    "Domicilio": "ITATI 555 SOL NACIENTE ",
+    "latitude": -27.7492398,
+    "longitude": -57.6197607,
+    "geocoded_address": "Escuela Normal Almirante Guillermo Brown, 555, Itatí, Sol Naciente, Municipio de Nuestra Señora del Rosario de Caá Catí, Departamento General Paz, Corrientes, 3407, Argentina",
+    "geocoded": true
+  },
+  {
+    "Jurisdiccion": "Corrientes",
+    "Localidad": "EL POLLO",
+    "Nombre": "ESCUELA Nº 51 BALBINO ROMERO",
+    "Domicilio": "   2ª SECCION",
+    "latitude": null,
+    "longitude": null,
+    "geocoded_address": null,
+    "geocoded": false
+  }
+]

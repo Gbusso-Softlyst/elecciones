@@ -1,0 +1,276 @@
+{
+  "BONPLAND": [
+    {
+      "nombre_completo": "ANTONIO CÉSAR HERRERA",
+      "dni": "22322916",
+      "categoria": "INTENDENTE",
+      "partido": "NUEVA ALIANZA BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "LAUTARO GABRIEL HERRERA AVALOS",
+      "dni": "39194568",
+      "categoria": "VICEINTENDENTE",
+      "partido": "NUEVA ALIANZA BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "DAN EMMANUEL VERA",
+      "dni": "33845302",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "NUEVA ALIANZA BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "SILVIA BEATRIZ RIVELLI",
+      "dni": "34468211",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "NUEVA ALIANZA BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 2
+    },
+    {
+      "nombre_completo": "GUILLERMO ADRIÁN RODRÍGUEZ",
+      "dni": "33723680",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "NUEVA ALIANZA BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "ANDREA VERÓNICA GRACES",
+      "dni": "37050426",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "NUEVA ALIANZA BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 2
+    },
+    {
+      "nombre_completo": "DIEGO ARMANDO DE JESÚS ROLDÁN",
+      "dni": "28980573",
+      "categoria": "INTENDENTE",
+      "partido": "UNIDOS POR BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "ANTONIO ZÁRATE",
+      "dni": "32241386",
+      "categoria": "VICEINTENDENTE",
+      "partido": "UNIDOS POR BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "CÉSAR ELIZANDRO AVELLANEDA",
+      "dni": "27889782",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "UNIDOS POR BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "ANDREA ALEJANDRA MONZÓN",
+      "dni": "34936361",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "UNIDOS POR BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 2
+    },
+    {
+      "nombre_completo": "KEVIN ADRIÁN RODRÍGUEZ",
+      "dni": "47745034",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "UNIDOS POR BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "MARÍA SOLEDAD MACIEL",
+      "dni": "36136677",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "UNIDOS POR BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 2
+    },
+    {
+      "nombre_completo": "MIÑO, RAMON HORACIO",
+      "dni": "20087450",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "ENCUENTRO POR CORRIENTES – ECO",
+      "municipio": "BONPLAND",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "MIÑO, LURDES ALDANA",
+      "dni": "46383051",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "ENCUENTRO POR CORRIENTES – ECO",
+      "municipio": "BONPLAND",
+      "orden": 2
+    },
+    {
+      "nombre_completo": "BARBOZA, RAFAEL ALEJANDRO",
+      "dni": "44294250",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "ENCUENTRO POR CORRIENTES – ECO",
+      "municipio": "BONPLAND",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "AVALOS, SONIA SOLEDAD",
+      "dni": "32727571",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "ENCUENTRO POR CORRIENTES – ECO",
+      "municipio": "BONPLAND",
+      "orden": 2
+    },
+    {
+      "nombre_completo": "PAOLA NOEMÍ PÉREZ",
+      "dni": "34468247",
+      "categoria": "INTENDENTE",
+      "partido": "LIMPIAR CORRIENTES- BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "ANTONIO JAVIER RUIZ DIAZ",
+      "dni": "35439324",
+      "categoria": "VICEINTENDENTE",
+      "partido": "LIMPIAR CORRIENTES- BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "DEBORA YANINA BONPLAND",
+      "dni": "35439325",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "LIMPIAR CORRIENTES- BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "MARCELO FABIAN ESCOBAR",
+      "dni": "37892785",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "LIMPIAR CORRIENTES- BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 2
+    },
+    {
+      "nombre_completo": "MARCIA LILIANA BARRIOS",
+      "dni": "38879290",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "LIMPIAR CORRIENTES- BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "FACUNDO MATÍAS CAMARGO",
+      "dni": "31261224",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "LIMPIAR CORRIENTES- BONPLAND",
+      "municipio": "BONPLAND",
+      "orden": 2
+    },
+    {
+      "nombre_completo": "ACUÑA, CARLOS EUDORO",
+      "dni": "12847250",
+      "categoria": "INTENDENTE",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "BONPLAND",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "MIÑO, FÉLIX",
+      "dni": "17703068",
+      "categoria": "VICEINTENDENTE",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "BONPLAND",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "CAÑETE, ANTONIA BEATRIZ",
+      "dni": "27889787",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "BONPLAND",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "MORAN, WILSON LUIS LEONARDO",
+      "dni": "45022830",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "BONPLAND",
+      "orden": 2
+    },
+    {
+      "nombre_completo": "AVELLANEDA, LIDIA YAMILA",
+      "dni": "31417336",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "BONPLAND",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "QUINTANA, JONATHAN LUIS DARIO",
+      "dni": "39189375",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "VAMOS CORRIENTES",
+      "municipio": "BONPLAND",
+      "orden": 2
+    },
+    {
+      "nombre_completo": "MIÑO, BERNARDO DAMIAN",
+      "dni": "33845320",
+      "categoria": "INTENDENTE",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "BONPLAND",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "TABORDA, LEANDRO GABRIEL",
+      "dni": "42736563",
+      "categoria": "VICEINTENDENTE",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "BONPLAND",
+      "orden": 0
+    },
+    {
+      "nombre_completo": "RODRIGUEZ, LEONARDO RAMON",
+      "dni": "42742164",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "BONPLAND",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "RETAMAR, ALIDA",
+      "dni": "22569090",
+      "categoria": "CONCEJAL TITULAR",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "BONPLAND",
+      "orden": 2
+    },
+    {
+      "nombre_completo": "RION, CÉSAR RAMÓN",
+      "dni": "23165698",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "BONPLAND",
+      "orden": 1
+    },
+    {
+      "nombre_completo": "MUÑOZ, ALBINA ALEJANDRA",
+      "dni": "27221454",
+      "categoria": "CONCEJAL SUPLENTE",
+      "partido": "LA LIBERTAD AVANZA",
+      "municipio": "BONPLAND",
+      "orden": 2
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "BONPLAND": {
+    "municipality": "BONPLAND",
+    "alliance_names": [
+      "VAMOS CORRIENTES",
+      "LA LIBERTAD AVANZA",
+      "LIMPIAR CORRIENTES - BONPLAND",
+      "UNIDOS POR BONPLAND",
+      "NUEVA ALIANZA BONPLAND",
+      "ENCUENTRO POR CORRIENTES - ECO"
+    ],
+    "candidates_by_position": {
+      "INTENDENTE": [],
+      "VICEINTENDENTE": [],
+      "CONCEJAL_TITULAR": [],
+      "CONCEJAL_SUPLENTE": []
+    },
+    "total_candidates": 0,
+    "extraction_success": false
+  },
+  "GOYA": {
+    "municipality": "GOYA",
+    "alliance_names": [
+      "VAMOS CORRIENTES",
+      "CAMBIÁ GOYA",
+      "GOYA NOS UNE",
+      "LA LIBERTAD AVANZA",
+      "PRIMERO GOYA - GOYA"
+    ],
+    "candidates_by_position": {
+      "INTENDENTE": [],
+      "VICEINTENDENTE": [],
+      "CONCEJAL_TITULAR": [
+        {
+          "name": "GABRIELA ITATÍ REFOJOS",
+          "dni": "20.780.115",
+          "position": "CONCEJAL_TITULAR",
+          "list_number": "4)",
+          "raw_text": "4) REFOJOS,\nGABRIELA ITATÍ D.N.I. Nº 20.780.115"
+        },
+        {
+          "name": "VIVIANA CRISTINA CANAPARRO",
+          "dni": "17.644.477",
+          "position": "CONCEJAL_TITULAR",
+          "list_number": "8)",
+          "raw_text": "8) CANAPARRO,\nVIVIANA CRISTINA D.N.I. Nº 17.644.477"
+        }
+      ],
+      "CONCEJAL_SUPLENTE": [
+        {
+          "name": "JOSÉ FÉLIX “NENIN” ENRIQUEZ",
+          "dni": "25.482.891",
+          "position": "CONCEJAL_SUPLENTE",
+          "list_number": "2)",
+          "raw_text": "2) ENRIQUEZ,\nJOSÉ FÉLIX “NENIN” D.N.I. Nº 25.482.891"
+        },
+        {
+          "name": "NAZARENA LILIAN NAGEL",
+          "dni": "44.088.977",
+          "position": "CONCEJAL_SUPLENTE",
+          "list_number": "3)",
+          "raw_text": "3) NAGEL, NAZARENA LILIAN\nD.N.I. Nº 44.088.977"
+        },
+        {
+          "name": "RAÚL ALBERTO ORSO",
+          "dni": "17.727.805",
+          "position": "CONCEJAL_SUPLENTE",
+          "list_number": "4)",
+          "raw_text": "4) ORSO, RAÚL ALBERTO D.N.I. Nº 17.727.805"
+        },
+        {
+          "name": "CRISTIAN NICOLÁS PAVICICH",
+          "dni": "36.831.891",
+          "position": "CONCEJAL_SUPLENTE",
+          "list_number": "1)",
+          "raw_text": "1) PAVICICH, CRISTIAN NICOLÁS\nD.N.I. N° 36.831.891"
+        },
+        {
+          "name": "LEONELA ITATÍ CHETTI",
+          "dni": "37.326.530",
+          "position": "CONCEJAL_SUPLENTE",
+          "list_number": "2)",
+          "raw_text": "2) CHETTI, LEONELA ITATÍ D.N.I. Nº 37.326.530"
+        },
+        {
+          "name": "LAUTARO BEJARANO",
+          "dni": "41.070.237",
+          "position": "CONCEJAL_SUPLENTE",
+          "list_number": "3)",
+          "raw_text": "3)\nBEJARANO, LAUTARO D.N.I. Nº 41.070.237"
+        },
+        {
+          "name": "LORENZA ITATÍ SEGOVIA",
+          "dni": "24.809.218",
+          "position": "CONCEJAL_SUPLENTE",
+          "list_number": "3)",
+          "raw_text": "3) SEGOVIA, LORENZA ITATÍ D.N.I. Nº 24.809.218"
+        },
+        {
+          "name": "NÉSTOR JESÚS CAÑETE",
+          "dni": "34.140.256",
+          "position": "CONCEJAL_SUPLENTE",
+          "list_number": "4)",
+          "raw_text": "4)\nCAÑETE, NÉSTOR JESÚS D.N.I. N° 34.140.256"
+        }
+      ]
+    },
+    "total_candidates": 10,
+    "extraction_success": true
+  },
+  "SANTO TOME": {
+    "municipality": "SANTO TOME",
+    "alliance_names": [
+      "VAMOS CORRIENTES",
+      "ENCUENTRO POR CORRIENTES - ECO +\nRENACER CORRENTINO",
+      "ENCUENTRO POR CORRIENTES - ECO + RENACER CORRENTINO",
+      "PRIMERO SANTO TOMÉ",
+      "CAMBIÁ SANTO TOMÉ",
+      "LA LIBERTAD AVANZA"
+    ],
+    "candidates_by_position": {
+      "INTENDENTE": [],
+      "VICEINTENDENTE": [],
+      "CONCEJAL_TITULAR": [],
+      "CONCEJAL_SUPLENTE": []
+    },
+    "total_candidates": 0,
+    "extraction_success": false
+  },
+  "Capital": {
+    "municipality": "Capital",
+    "alliance_names": [
+      "VAMOS CORRIENTES",
+      "LA LIBERTAD AVANZA",
+      "CAMBIÁ CORRIENTES",
+      "LIMPIAR CORRIENTES - CORRIENTES",
+      "ENCUENTRO POR CORRIENTES - ECO"
+    ],
+    "candidates_by_position": {
+      "INTENDENTE": [],
+      "VICEINTENDENTE": [],
+      "CONCEJAL_TITULAR": [],
+      "CONCEJAL_SUPLENTE": []
+    },
+    "total_candidates": 0,
+    "extraction_success": false
+  },
+  "BELLA VISTA": {
+    "municipality": "BELLA VISTA",
+    "alliance_names": [
+      "VAMOS CORRIENTES",
+      "BELLA VISTA PUEDE MAS",
+      "LA LIBERTAD AVANZA",
+      "ENCUENTRO POR CORRIENTES - ECO"
+    ],
+    "candidates_by_position": {
+      "INTENDENTE": [],
+      "VICEINTENDENTE": [],
+      "CONCEJAL_TITULAR": [],
+      "CONCEJAL_SUPLENTE": []
+    },
+    "total_candidates": 0,
+    "extraction_success": false
+  },
+  "SALADAS": {
+    "municipality": "SALADAS",
+    "alliance_names": [
+      "VAMOS CORRIENTES",
+      "JUNTOS POR SALADAS",
+      "PRIMERO SALADAS",
+      "ENCUENTRO POR CORRIENTES - ECO",
+      "LA LIBERTAD AVANZA"
+    ],
+    "candidates_by_position": {
+      "INTENDENTE": [],
+      "VICEINTENDENTE": [],
+      "CONCEJAL_TITULAR": [],
+      "CONCEJAL_SUPLENTE": []
+    },
+    "total_candidates": 0,
+    "extraction_success": false
+  },
+  "EMPEDRADO": {
+    "municipality": "EMPEDRADO",
+    "alliance_names": [
+      "SOMOS EMPEDRADO",
+      "VAMOS CORRIENTES",
+      "EMPEDRADO NOS UNE",
+      "UNIDAD CORRENTINA DE\nEMPEDRADO",
+      "CAMBIÁ EMPEDRADO",
+      "N° 302 Corrientes, 22 de Julio de 2025.-\nVISTO: Estos autos caratulados: “ENCUENTRO POR CORRIENTES (ECO)",
+      "PRIMERO EMPEDRADO",
+      "LA LIBERTAD AVANZA",
+      "N° 449 Corrientes, 25 de Julio de 2025.-\nVISTO: Estos autos caratulados: “EMPEDRADO NOS UNE"
+    ],
+    "candidates_by_position": {
+      "INTENDENTE": [],
+      "VICEINTENDENTE": [],
+      "CONCEJAL_TITULAR": [],
+      "CONCEJAL_SUPLENTE": []
+    },
+    "total_candidates": 0,
+    "extraction_success": false
+  },
+  "ALVEAR": {
+    "municipality": "ALVEAR",
+    "alliance_names": [
+      "VAMOS CORRIENTES",
+      "LA LIBERTAD AVANZA",
+      "VAMOS ALVEAR",
+      "ALVEAR CON VOS",
+      "FRENTE VECINAL ALVEARENSE",
+      "ENCUENTRO POR CORRIENTES - ECO",
+      "PRIMERO ALVEAR"
+    ],
+    "candidates_by_position": {
+      "INTENDENTE": [],
+      "VICEINTENDENTE": [],
+      "CONCEJAL_TITULAR": [],
+      "CONCEJAL_SUPLENTE": []
+    },
+    "total_candidates": 0,
+    "extraction_success": false
+  },
+  "CARLOS PELLEGRINI": {
+    "municipality": "CARLOS PELLEGRINI",
+    "alliance_names": [
+      "LIMPIAR CORRIENTES - CARLOS PELLEGRINI",
+      "ENCUENTRO POR CORRIENTES - ECO",
+      "LIMPIAR CORRIENTES – CARLOS\nPELLEGRINI",
+      "VAMOS PELLEGRINI",
+      "LA LIBERTAD AVANZA"
+    ],
+    "candidates_by_position": {
+      "INTENDENTE": [],
+      "VICEINTENDENTE": [],
+      "CONCEJAL_TITULAR": [],
+      "CONCEJAL_SUPLENTE": []
+    },
+    "total_candidates": 0,
+    "extraction_success": false
+  }
+}

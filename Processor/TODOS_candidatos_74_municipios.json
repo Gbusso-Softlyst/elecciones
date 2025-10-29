@@ -1,0 +1,886 @@
+{
+  "metadata": {
+    "fecha_extraccion": "2025-01-04",
+    "fuente": "PDFs judiciales - Extracción multi-formato",
+    "descripcion": "Candidatos de TODOS los municipios - Elecciones Corrientes 2025",
+    "total_municipios_procesados": 18,
+    "total_municipios_disponibles": 74,
+    "porcentaje_exito": 24.3,
+    "municipios_fallidos": 56,
+    "lista_fallidos": [
+      "9 DE JULIO",
+      "ALVEAR",
+      "BELLA VISTA",
+      "BONPLAND",
+      "Beron De Astrada",
+      "CARLOS PELLEGRINI",
+      "CAROLINA COLONIA CAROLINA",
+      "CAZADORES CORRENTINOS",
+      "CECILIO ECHAVARRIA",
+      "CHAVARRIA",
+      "COLONIA LIBERTAD",
+      "COLONIA LIEBIG",
+      "COLONIA PANDO",
+      "CRUZ DE LOS MILAGROS",
+      "CURUZU CUATIA",
+      "Caa Cati",
+      "Capital",
+      "Concepcion",
+      "EL SOMBRERO",
+      "EMPEDRADO"
+    ],
+    "total_candidatos": 101,
+    "total_partidos": 26,
+    "categorias_globales": {
+      "CONCEJAL TITULAR": 45,
+      "CONCEJAL SUPLENTE": 37,
+      "INTENDENTE": 19
+    }
+  },
+  "candidatos_por_municipio": {
+    "FELIPE YOFRE": [
+      {
+        "nombre_completo": "CENTURION ANDREA",
+        "dni": "12710358",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "VAMOS POR YOFRE",
+        "municipio": "FELIPE YOFRE",
+        "orden": 3
+      }
+    ],
+    "GUAVIRAVI": [
+      {
+        "nombre_completo": "MAYA, PEDRO ERNESTO",
+        "dni": "21554152",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "JUNTOS POR GUAVIRAVÍ",
+        "municipio": "GUAVIRAVI",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "TORRES, ANGEL GABRIEL",
+        "dni": "17282952",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "JUNTOS POR GUAVIRAVÍ",
+        "municipio": "GUAVIRAVI",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "BRAVO, BRUNO ALEJANDRO",
+        "dni": "34353473",
+        "categoria": "INTENDENTE",
+        "partido": "VAMOS GUAVIRAVÍ TENEMOS FUTURO",
+        "municipio": "GUAVIRAVI",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "AYALA, MARÍA BELEN",
+        "dni": "34353462",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "VAMOS GUAVIRAVÍ TENEMOS FUTURO",
+        "municipio": "GUAVIRAVI",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "MENDEZ RIBEIRO, CRISTIAN TOMAS",
+        "dni": "42737568",
+        "categoria": "INTENDENTE",
+        "partido": "GUAVIRAVI CON TODOS",
+        "municipio": "GUAVIRAVI",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "BAEZ, VICTOR HUGO OSCAR",
+        "dni": "21495419",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "GUAVIRAVI CON TODOS",
+        "municipio": "GUAVIRAVI",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "NUÑEZ, PATRICIA EVANGELINA",
+        "dni": "36272432",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "GUAVIRAVI CON TODOS",
+        "municipio": "GUAVIRAVI",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "VARGAS, DIANA SORAYA",
+        "dni": "41249256",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "LIMPIAR CORRIENTES-GUAVIRAVÍ",
+        "municipio": "GUAVIRAVI",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "BRAVO, EDELMIRO ARISTOBULO",
+        "dni": "11740485",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "LIMPIAR CORRIENTES-GUAVIRAVÍ",
+        "municipio": "GUAVIRAVI",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "BOUCHET, ROBERTO LUIS",
+        "dni": "27554431",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "LIMPIAR CORRIENTES-GUAVIRAVÍ",
+        "municipio": "GUAVIRAVI",
+        "orden": 1
+      }
+    ],
+    "HERLITZKA": [
+      {
+        "nombre_completo": "BARRIOS, FRANCO DAVID",
+        "dni": "32213037",
+        "categoria": "INTENDENTE",
+        "partido": "JUNTOS VAMOS HERTLITZKA",
+        "municipio": "HERLITZKA",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "SENA, BERNARDA",
+        "dni": "24349681",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "JUNTOS VAMOS HERTLITZKA",
+        "municipio": "HERLITZKA",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "GALARZA, JAVIER ANIBAL",
+        "dni": "32183979",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "JUNTOS VAMOS HERTLITZKA",
+        "municipio": "HERLITZKA",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "GÓMEZ, DELIA CAROLINA",
+        "dni": "29410817",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "JUNTOS VAMOS HERTLITZKA",
+        "municipio": "HERLITZKA",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "ENCINAS, MARCELO DANIEL",
+        "dni": "38396108",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "JUNTOS VAMOS HERTLITZKA",
+        "municipio": "HERLITZKA",
+        "orden": 2
+      }
+    ],
+    "ITA IBATE": [
+      {
+        "nombre_completo": "RIVEROS LONGONI, ROLANDO",
+        "dni": "33423929",
+        "categoria": "INTENDENTE",
+        "partido": "ALIANZA ITAIBATEÑA POR EL CAMBIO",
+        "municipio": "ITA IBATE",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "NUÑEZ, RAMÓN FEDERICO",
+        "dni": "36318003",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "ALIANZA ITAIBATEÑA POR EL CAMBIO",
+        "municipio": "ITA IBATE",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "IRIGOYEN, SILVIA ALEJANDRA",
+        "dni": "21976805",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "ALIANZA ITAIBATEÑA POR EL CAMBIO",
+        "municipio": "ITA IBATE",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "WAGNER, WALTER WELMER WASHINGTON",
+        "dni": "40122857",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "ITA IBATE",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "LEIVA, SERGIO",
+        "dni": "37467901",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "ITA IBATE",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "BRAMANTE, ANGELA ESTER",
+        "dni": "31180333",
+        "categoria": "INTENDENTE",
+        "partido": "VAMOS ITA IBATE",
+        "municipio": "ITA IBATE",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "AÚN, ANGEL ALICIA",
+        "dni": "23397691",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "VAMOS ITA IBATE",
+        "municipio": "ITA IBATE",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "APONTE, GISSEL CAROLINA",
+        "dni": "33645809",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "VAMOS ITA IBATE",
+        "municipio": "ITA IBATE",
+        "orden": 1
+      }
+    ],
+    "ITATI": [
+      {
+        "nombre_completo": "ZACARÍAS, ADRIAN PEDRO JOSÉ",
+        "dni": "36114128",
+        "categoria": "INTENDENTE",
+        "partido": "UNIDOS POR ITATI",
+        "municipio": "ITATI",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "TONELOTTO, ALICIA GUILLERMINA",
+        "dni": "12374119",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "UNIDOS POR ITATI",
+        "municipio": "ITATI",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "CENTURIÓN, JULIO CÉSAR",
+        "dni": "36028143",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "UNIDOS POR ITATI",
+        "municipio": "ITATI",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "GOYECHEA, GRACIELA FRANCISCA",
+        "dni": "24510912",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "UNIDOS POR ITATI",
+        "municipio": "ITATI",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "RODRIGUEZ, FRANCISCO ARIEL",
+        "dni": "35116532",
+        "categoria": "INTENDENTE",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "ITATI",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "GALLOSO, TRANSITO LUIS LEANDRO",
+        "dni": "36028113",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "ITATI",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "BOBADILLA, DIONISIO CARLOS",
+        "dni": "31229162",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "ITATI",
+        "orden": 3
+      },
+      {
+        "nombre_completo": "ESPINOLA, BELEN MARILIN",
+        "dni": "42451358",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "ITATI",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "GOMEZ MONTENEGRO, PEDRO",
+        "dni": "26320852",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "ITATI",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "FERNANDEZ, JOSE GERMAN",
+        "dni": "29987827",
+        "categoria": "INTENDENTE",
+        "partido": "SOMOS ITATI",
+        "municipio": "ITATI",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "ALVAREZ, GUSTAVO LUIS",
+        "dni": "35463953",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "SOMOS ITATI",
+        "municipio": "ITATI",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "SUAREZ, MARIO RUBEN",
+        "dni": "16614286",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "SOMOS ITATI",
+        "municipio": "ITATI",
+        "orden": 3
+      },
+      {
+        "nombre_completo": "SOSA, WENCESLADA",
+        "dni": "14258174",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "SOMOS ITATI",
+        "municipio": "ITATI",
+        "orden": 1
+      }
+    ],
+    "ITUZAINGO": [
+      {
+        "nombre_completo": "GRAMAJO, DANIEL HORACIO",
+        "dni": "26776833",
+        "categoria": "INTENDENTE",
+        "partido": "ITUZAINGO MERECE MAS",
+        "municipio": "ITUZAINGO",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "SPERDUTTI, NORMA",
+        "dni": "21976786",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "ITUZAINGO MERECE MAS",
+        "municipio": "ITUZAINGO",
+        "orden": 3
+      },
+      {
+        "nombre_completo": "ROLON MOLINA, MARIELA ALEJANDRA DEL PILAR",
+        "dni": "31579384",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "ITUZAINGO MERECE MAS",
+        "municipio": "ITUZAINGO",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "NICOLAS, JOSE EMILIO",
+        "dni": "31719667",
+        "categoria": "INTENDENTE",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "ITUZAINGO",
+        "orden": 0
+      }
+    ],
+    "JUAN PUJOL": [
+      {
+        "nombre_completo": "INSAURRALDE, MIGUEL ANGEL",
+        "dni": "34083553",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "JUAN PUJOL",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "MEDINA, RICARDO ANTONIO",
+        "dni": "23210276",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "JUAN PUJOL",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "BARRIOS, JAQUELINE ANABELA SOLEDAD",
+        "dni": "37888008",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "JUAN PUJOL",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "LEZTANI, ALEJANDRO JAVIER",
+        "dni": "23255333",
+        "categoria": "INTENDENTE",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "JUAN PUJOL",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "MILLER, ROMINA ALEJANDRA",
+        "dni": "29885478",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "JUAN PUJOL",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "PERCARA, DAHIANA BELEN",
+        "dni": "37883003",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "JUAN PUJOL",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "BENITEZ, FRANCISCO ANGEL",
+        "dni": "40508691",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "JUAN PUJOL",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "MARTINO, ROBERTO ARIEL",
+        "dni": "29642243",
+        "categoria": "INTENDENTE",
+        "partido": "ENCUENTRO POR CORRIENTES - ECO",
+        "municipio": "JUAN PUJOL",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "SANDOVAL, NATALIA JUDIT",
+        "dni": "32182805",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "ENCUENTRO POR CORRIENTES - ECO",
+        "municipio": "JUAN PUJOL",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "TERCARA, SORAYA INES",
+        "dni": "36714340",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "ENCUENTRO POR CORRIENTES - ECO",
+        "municipio": "JUAN PUJOL",
+        "orden": 1
+      }
+    ],
+    "LA CRUZ": [
+      {
+        "nombre_completo": "MIÑO, JUAN CARLOS",
+        "dni": "27428973",
+        "categoria": "INTENDENTE",
+        "partido": "CAMBIA LA CRUZ",
+        "municipio": "LA CRUZ",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "MIÑO, JUAN CARLOS",
+        "dni": "27428973",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "CAMBIA LA CRUZ",
+        "municipio": "LA CRUZ",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "ARIZAGA, SEBASTIAN ARIEL",
+        "dni": "35464757",
+        "categoria": "INTENDENTE",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "LA CRUZ",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "OLIVA, NOEMI",
+        "dni": "17264332",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "LA CRUZ",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "PIEDRABUENA, ALEJANDRO ANACLETO",
+        "dni": "37076998",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "LA CRUZ",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "AGUILAR, KAREN ANTONELA",
+        "dni": "40509306",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "LA CRUZ",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "ALEGRE, MARIA GABRIELA",
+        "dni": "32954073",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "ENCUENTRO CON TODOS",
+        "municipio": "LA CRUZ",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "BENAVIDEZ, JESSICA TATIANA",
+        "dni": "34936096",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "COMPROMISO CON TODOS",
+        "municipio": "LA CRUZ",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "CARDOZO, MARIANA ESTER",
+        "dni": "21508589",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "COMPROMISO CON TODOS",
+        "municipio": "LA CRUZ",
+        "orden": 2
+      }
+    ],
+    "LAVALLE PUERTO LAVALLE": [
+      {
+        "nombre_completo": "ALEGRE, MARIA ITATI",
+        "dni": "23357544",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "CAMBIA LAVALLE",
+        "municipio": "LAVALLE PUERTO LAVALLE",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "FRIESE, ALDO HERNANDO",
+        "dni": "30803200",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "JUNTOS POR LAVALLE",
+        "municipio": "LAVALLE PUERTO LAVALLE",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "CHAMORRO, DULCINEA EMILCE",
+        "dni": "26362504",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "JUNTOS POR LAVALLE",
+        "municipio": "LAVALLE PUERTO LAVALLE",
+        "orden": 1
+      }
+    ],
+    "LOMAS DE VALLEJOS": [
+      {
+        "nombre_completo": "SANDOVAL, MARIANA JUDITH JACQUELINE",
+        "dni": "38873182",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "FRENTE POR LOMAS PORA",
+        "municipio": "LOMAS DE VALLEJOS",
+        "orden": 2
+      }
+    ],
+    "LORETO": [
+      {
+        "nombre_completo": "IBAÑEZ BALMACEDA, MARCELO DANIEL",
+        "dni": "47424282",
+        "categoria": "INTENDENTE",
+        "partido": "CAMBIA LORETO",
+        "municipio": "LORETO",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "CANTERO, MIRIAN SOLEDAD",
+        "dni": "42738689",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "LORETO",
+        "orden": 1
+      }
+    ],
+    "MERCEDES": [
+      {
+        "nombre_completo": "CABELLO SILVIA BEATRIZ",
+        "dni": "31418846",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "FRENTE AMPLIO MERCEDEÑO",
+        "municipio": "MERCEDES",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "CELSER SANCHEZ ANTONIO NICOLAS",
+        "dni": "36388579",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "FRENTE AMPLIO MERCEDEÑO",
+        "municipio": "MERCEDES",
+        "orden": 3
+      },
+      {
+        "nombre_completo": "ROMAN MARIA JOSE",
+        "dni": "25009833",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "FRENTE AMPLIO MERCEDEÑO",
+        "municipio": "MERCEDES",
+        "orden": 4
+      },
+      {
+        "nombre_completo": "CACERES DANTE GASTÓN",
+        "dni": "34368197",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "FRENTE AMPLIO MERCEDEÑO",
+        "municipio": "MERCEDES",
+        "orden": 5
+      },
+      {
+        "nombre_completo": "MACIEL ALICIA MABEL",
+        "dni": "26935231",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "FRENTE AMPLIO MERCEDEÑO",
+        "municipio": "MERCEDES",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "DEL FIERRO MARIO MARTIN ELIAS",
+        "dni": "38552003",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "FRENTE AMPLIO MERCEDEÑO",
+        "municipio": "MERCEDES",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "LEIVA CLAUDIA CAROLINA",
+        "dni": "28684997",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "FRENTE AMPLIO MERCEDEÑO",
+        "municipio": "MERCEDES",
+        "orden": 3
+      }
+    ],
+    "MONTE CASEROS": [
+      {
+        "nombre_completo": "RETAMERO, DAHIANA MAYLEN",
+        "dni": "37888262",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "MONTE CASEROS",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "BENTANCOURT BAEZ, MARCOS ANTONIO",
+        "dni": "30099541",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "MONTE CASEROS",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "MEZA, EMILIANO NICOLAS",
+        "dni": "38309328",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "MONTE CASEROS",
+        "orden": 4
+      },
+      {
+        "nombre_completo": "TADEO, GABRIELA ITATI",
+        "dni": "31420996",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "MONTE CASEROS",
+        "orden": 5
+      },
+      {
+        "nombre_completo": "MONZON, LUCAS ANDRES",
+        "dni": "42301628",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "MONTE CASEROS",
+        "orden": 6
+      },
+      {
+        "nombre_completo": "ASTARLOA, MARIA SILVINA",
+        "dni": "34757547",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "MONTE CASEROS",
+        "orden": 7
+      },
+      {
+        "nombre_completo": "TABORDA, FERNANDO DAMIAN",
+        "dni": "27888026",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "MONTE CASEROS",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "CUSINATO, AGOSTINA",
+        "dni": "32979336",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "MONTE CASEROS",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "VASQUEZ, GUSTAVO MATIAS",
+        "dni": "31719791",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "MONTE CASEROS",
+        "orden": 3
+      },
+      {
+        "nombre_completo": "GONZALEZ, ANTONELLA YAQUELIN",
+        "dni": "39189696",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "MONTE CASEROS",
+        "orden": 4
+      }
+    ],
+    "PAGO DE LOS DESEOS": [
+      {
+        "nombre_completo": "Ledesma, Norberto Andres",
+        "dni": "33417913",
+        "categoria": "INTENDENTE",
+        "partido": "LA LIBERTAD AVANZA",
+        "municipio": "PAGO DE LOS DESEOS",
+        "orden": 0
+      }
+    ],
+    "PASO DE LA PATRIA": [
+      {
+        "nombre_completo": "Sena, Lorenzo Rito",
+        "dni": "23423243",
+        "categoria": "INTENDENTE",
+        "partido": "LIMPIAR CORRIENTES",
+        "municipio": "PASO DE LA PATRIA",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "Arcauz, José Carlos",
+        "dni": "20084801",
+        "categoria": "INTENDENTE",
+        "partido": "UN PASO EN ACCIÓN",
+        "municipio": "PASO DE LA PATRIA",
+        "orden": 0
+      }
+    ],
+    "PASO DE LOS LIBRES": [
+      {
+        "nombre_completo": "MARTELLI, CRISTINA NATALIA",
+        "dni": "29197589",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "CAMBIÁ PASO DE LOS LIBRES",
+        "municipio": "PASO DE LOS LIBRES",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "BARRIENTOS, SEBASTIAN FERNANDO",
+        "dni": "25621986",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "CAMBIÁ PASO DE LOS LIBRES",
+        "municipio": "PASO DE LOS LIBRES",
+        "orden": 2
+      },
+      {
+        "nombre_completo": "ENCINA, BIBIANA MARICEL",
+        "dni": "36889198",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "CAMBIÁ PASO DE LOS LIBRES",
+        "municipio": "PASO DE LOS LIBRES",
+        "orden": 3
+      },
+      {
+        "nombre_completo": "MONTIEL, JUAN AUGUSTO",
+        "dni": "34757768",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "CAMBIÁ PASO DE LOS LIBRES",
+        "municipio": "PASO DE LOS LIBRES",
+        "orden": 4
+      },
+      {
+        "nombre_completo": "SARZA, DAIANA ELISABET",
+        "dni": "39189204",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "CAMBIÁ PASO DE LOS LIBRES",
+        "municipio": "PASO DE LOS LIBRES",
+        "orden": 5
+      },
+      {
+        "nombre_completo": "MONZON BARBOZA, BRUNO ALEJANDRO",
+        "dni": "42059830",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "CAMBIÁ PASO DE LOS LIBRES",
+        "municipio": "PASO DE LOS LIBRES",
+        "orden": 6
+      },
+      {
+        "nombre_completo": "ROMERO, MIRTA GABRIELA",
+        "dni": "45941224",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "CAMBIÁ PASO DE LOS LIBRES",
+        "municipio": "PASO DE LOS LIBRES",
+        "orden": 7
+      },
+      {
+        "nombre_completo": "MELGAR, PABLO SEBASTIAN",
+        "dni": "38315907",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "CAMBIÁ PASO DE LOS LIBRES",
+        "municipio": "PASO DE LOS LIBRES",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "FRIAS, SULMA ESTHER",
+        "dni": "06381405",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "CAMBIÁ PASO DE LOS LIBRES",
+        "municipio": "PASO DE LOS LIBRES",
+        "orden": 2
+      }
+    ],
+    "RIACHUELO": [
+      {
+        "nombre_completo": "Tejo Wroblewski Nicolas Esteban",
+        "dni": "32762369",
+        "categoria": "INTENDENTE",
+        "partido": "TENEMOS FUTURO” para las elecciones del 31/08/2025 para la categoría de INTENDENTE al Sr. Tejo Wroblewski Nicolas Esteban",
+        "municipio": "RIACHUELO",
+        "orden": 0
+      },
+      {
+        "nombre_completo": "Rodriguez Alvaro",
+        "dni": "33683650",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "TENEMOS FUTURO” para las elecciones del 31/08/2025 para la categoría de INTENDENTE al Sr. Tejo Wroblewski Nicolas Esteban",
+        "municipio": "RIACHUELO",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "Fidanza Jose Ricardo",
+        "dni": "5668634",
+        "categoria": "CONCEJAL TITULAR",
+        "partido": "TENEMOS FUTURO” para las elecciones del 31/08/2025 para la categoría de INTENDENTE al Sr. Tejo Wroblewski Nicolas Esteban",
+        "municipio": "RIACHUELO",
+        "orden": 3
+      },
+      {
+        "nombre_completo": "Villanueva Rosa Elvira",
+        "dni": "23741647",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "TENEMOS FUTURO” para las elecciones del 31/08/2025 para la categoría de INTENDENTE al Sr. Tejo Wroblewski Nicolas Esteban",
+        "municipio": "RIACHUELO",
+        "orden": 1
+      },
+      {
+        "nombre_completo": "Vicentin Monica Adriana",
+        "dni": "27794521",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "TENEMOS FUTURO” para las elecciones del 31/08/2025 para la categoría de INTENDENTE al Sr. Tejo Wroblewski Nicolas Esteban",
+        "municipio": "RIACHUELO",
+        "orden": 3
+      }
+    ],
+    "VILLA OLIVARI": [
+      {
+        "nombre_completo": "GONZALEZ, NILDA MARISOL",
+        "dni": "26428479",
+        "categoria": "CONCEJAL SUPLENTE",
+        "partido": "VAMOS CORRIENTES",
+        "municipio": "VILLA OLIVARI",
+        "orden": 1
+      }
+    ]
+  }
+}
